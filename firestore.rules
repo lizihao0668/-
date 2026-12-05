@@ -1,0 +1,161 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net: Default-deny everything
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidDateString(val) {
+      return val is string && (val == '' || (val.size() == 10 && val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')));
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.userId is string && data.userId == userId && data.userId.size() <= 128 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 60 &&
+             data.dailyGoal is int && data.dailyGoal >= 5 && data.dailyGoal <= 50 &&
+             data.speechRatePercent is int && data.speechRatePercent >= 50 && data.speechRatePercent <= 150 &&
+             data.currentStreak is int && data.currentStreak >= 0 && data.currentStreak <= 10000 &&
+             data.longestStreak is int && data.longestStreak >= 0 && data.longestStreak <= 10000 &&
+             isValidDateString(data.lastCheckInDate) &&
+             data.totalMasteredCount is int && data.totalMasteredCount >= 0 && data.totalMasteredCount <= 850 &&
+             data.unlockedMedalIds is list && data.unlockedMedalIds.size() <= 20 &&
+             (data.unlockedMedalIds.size() == 0 || data.unlockedMedalIds[0] is string) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidWordProgress(data, userId, wordId) {
+      return data.userId is string && data.userId == userId && data.userId.size() <= 128 &&
+             data.wordId is string && data.wordId == wordId && data.wordId.size() >= 1 && data.wordId.size() <= 20 &&
+             data.status in ['LEARNING', 'MISTAKE', 'MASTERED'] &&
+             data.wrongCount is int && data.wrongCount >= 0 && data.wrongCount <= 10000 &&
+             data.correctStreak is int && data.correctStreak >= 0 && data.correctStreak <= 10000 &&
+             isValidDateString(data.lastWrongDate) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidDailyCheckIn(data, userId, dateKey) {
+      return data.userId is string && data.userId == userId && data.userId.size() <= 128 &&
+             data.dateKey is string && data.dateKey == dateKey &&
+             data.dateKey.size() == 10 && data.dateKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+             data.wordsReviewed is int && data.wordsReviewed >= 0 && data.wordsReviewed <= 850 &&
+             data.quizCorrectCount is int && data.quizCorrectCount >= 0 && data.quizCorrectCount <= 2000 &&
+             data.goalMet is bool &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       incoming().keys().hasAll([
+                         'userId', 'displayName', 'dailyGoal', 'speechRatePercent',
+                         'currentStreak', 'longestStreak', 'lastCheckInDate',
+                         'totalMasteredCount', 'unlockedMedalIds', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'dailyGoal', 'speechRatePercent',
+                         'currentStreak', 'longestStreak', 'lastCheckInDate',
+                         'totalMasteredCount', 'unlockedMedalIds', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidUserProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'dailyGoal', 'speechRatePercent',
+                         'currentStreak', 'longestStreak', 'lastCheckInDate',
+                         'totalMasteredCount', 'unlockedMedalIds', 'updatedAt'
+                       ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /wordProgress/{wordId} {
+        allow get: if isOwner(userId) && isValidId(wordId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(wordId) &&
+                         incoming().keys().hasAll([
+                           'userId', 'wordId', 'status', 'wrongCount',
+                           'correctStreak', 'lastWrongDate', 'createdAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'userId', 'wordId', 'status', 'wrongCount',
+                           'correctStreak', 'lastWrongDate', 'createdAt', 'updatedAt'
+                         ]) &&
+                         isValidWordProgress(incoming(), userId, wordId);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(wordId) &&
+                         isValidWordProgress(incoming(), userId, wordId) &&
+                         incoming().userId == existing().userId &&
+                         incoming().wordId == existing().wordId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'status', 'wrongCount', 'correctStreak', 'lastWrongDate', 'updatedAt'
+                         ]);
+
+        allow delete: if isOwner(userId) && isValidId(wordId);
+      }
+
+      match /checkIns/{dateKey} {
+        allow get: if isOwner(userId) && isValidId(dateKey);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(dateKey) &&
+                         incoming().keys().hasAll([
+                           'userId', 'dateKey', 'wordsReviewed',
+                           'quizCorrectCount', 'goalMet', 'createdAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'userId', 'dateKey', 'wordsReviewed',
+                           'quizCorrectCount', 'goalMet', 'createdAt', 'updatedAt'
+                         ]) &&
+                         isValidDailyCheckIn(incoming(), userId, dateKey);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(dateKey) &&
+                         isValidDailyCheckIn(incoming(), userId, dateKey) &&
+                         incoming().userId == existing().userId &&
+                         incoming().dateKey == existing().dateKey &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'wordsReviewed', 'quizCorrectCount', 'goalMet', 'updatedAt'
+                         ]);
+
+        allow delete: if isOwner(userId) && isValidId(dateKey);
+      }
+    }
+  }
+}

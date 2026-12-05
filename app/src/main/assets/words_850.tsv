@@ -1,0 +1,850 @@
+w001	I	/aɪ/	pron.	我	I love reading English books.	我喜欢读英语书。	STAGE_1_STARTER	代词与问候
+w002	you	/juː/	pron.	你；你们	You are a brave little prince.	你是个勇敢的小王子。	STAGE_1_STARTER	代词与问候
+w003	he	/hiː/	pron.	他	He reads a story every morning.	他每天早上读一个故事。	STAGE_1_STARTER	代词与问候
+w004	she	/ʃiː/	pron.	她	She likes drawing stars.	她喜欢画星星。	STAGE_1_STARTER	代词与问候
+w005	it	/ɪt/	pron.	它	It is a cute white rabbit.	它是一只可爱的白兔。	STAGE_1_STARTER	代词与问候
+w006	we	/wiː/	pron.	我们	We learn new words together.	我们一起学习新单词。	STAGE_1_STARTER	代词与问候
+w007	they	/ðeɪ/	pron.	他们；它们	They play in the royal garden.	他们在皇家花园里玩耍。	STAGE_1_STARTER	代词与问候
+w008	my	/maɪ/	pron.	我的	This is my favorite notebook.	这是我最喜欢的笔记本。	STAGE_1_STARTER	代词与问候
+w009	your	/jɔːr/	pron.	你的；你们的	Wash your hands before dinner.	晚饭前要洗手。	STAGE_1_STARTER	代词与问候
+w010	hello	/həˈləʊ/	int.	你好	Hello, nice to meet you!	你好，很高兴认识你！	STAGE_1_STARTER	代词与问候
+w011	hi	/haɪ/	int.	嗨	Hi, let us read together.	嗨，我们一起读吧。	STAGE_1_STARTER	代词与问候
+w012	goodbye	/ˌɡʊdˈbaɪ/	int.	再见	Say goodbye to your teacher.	和你的老师说再见。	STAGE_1_STARTER	代词与问候
+w013	please	/pliːz/	int.	请	Please open your English book.	请打开你的英语书。	STAGE_1_STARTER	代词与问候
+w014	thank	/θæŋk/	v.	感谢	Thank you for your warm help.	谢谢你热情的帮助。	STAGE_1_STARTER	代词与问候
+w015	yes	/jes/	adv.	是的	Yes, I know this word!	是的，我认识这个单词！	STAGE_1_STARTER	代词与问候
+w016	no	/nəʊ/	adv.	不；没有	No problem, let us try again.	没问题，我们再试一次。	STAGE_1_STARTER	代词与问候
+w017	name	/neɪm/	n.	名字	Write your name on the cover.	把你的名字写在封面上。	STAGE_1_STARTER	代词与问候
+w018	friend	/frend/	n.	朋友	A good book is a loyal friend.	好书是忠实的朋友。	STAGE_1_STARTER	代词与问候
+w019	boy	/bɔɪ/	n.	男孩	The little boy reads aloud.	小男孩大声朗读。	STAGE_1_STARTER	代词与问候
+w020	girl	/ɡɜːrl/	n.	女孩	The girl sings an English song.	女孩唱了一首英文歌。	STAGE_1_STARTER	家庭与人物
+w021	mom	/mɑːm/	n.	妈妈	Mom gives me a warm hug.	妈妈给了我一个温暖的拥抱。	STAGE_1_STARTER	家庭与人物
+w022	dad	/dæd/	n.	爸爸	Dad reads stories with me.	爸爸和我一起读故事。	STAGE_1_STARTER	家庭与人物
+w023	mother	/ˈmʌðər/	n.	母亲	My mother makes sweet bread.	我的母亲做香甜的面包。	STAGE_1_STARTER	家庭与人物
+w024	father	/ˈfɑːðər/	n.	父亲	My father teaches me to swim.	我的父亲教我游泳。	STAGE_1_STARTER	家庭与人物
+w025	sister	/ˈsɪstər/	n.	姐妹	My sister has a yellow bag.	我的姐姐有一个黄色书包。	STAGE_1_STARTER	家庭与人物
+w026	brother	/ˈbrʌðər/	n.	兄弟	My brother likes playing football.	我的哥哥喜欢踢足球。	STAGE_1_STARTER	家庭与人物
+w027	baby	/ˈbeɪbi/	n.	婴儿；宝宝	The baby sleeps in the cradle.	宝宝在摇篮里睡觉。	STAGE_1_STARTER	家庭与人物
+w028	family	/ˈfæməli/	n.	家庭；家人	I love my happy family.	我爱我幸福的家庭。	STAGE_1_STARTER	家庭与人物
+w029	grandma	/ˈɡrænmɑː/	n.	奶奶；外婆	Grandma grows flowers in the yard.	奶奶在院子里种花。	STAGE_1_STARTER	家庭与人物
+w030	grandpa	/ˈɡrænpɑː/	n.	爷爷；外公	Grandpa drinks green tea.	爷爷喝绿茶。	STAGE_1_STARTER	家庭与人物
+w031	teacher	/ˈtiːtʃər/	n.	老师	Our English teacher is very kind.	我们的英语老师非常和蔼。	STAGE_1_STARTER	家庭与人物
+w032	student	/ˈstjuːdənt/	n.	学生	Every student has a new book.	每个学生都有一本新书。	STAGE_1_STARTER	家庭与人物
+w033	king	/kɪŋ/	n.	国王	The wise king loves reading.	智慧的国王热爱阅读。	STAGE_1_STARTER	家庭与人物
+w034	queen	/kwiːn/	n.	王后；女王	The queen wears a bright crown.	王后戴着闪亮的王冠。	STAGE_1_STARTER	家庭与人物
+w035	prince	/prɪns/	n.	王子	The little prince learns ten words.	小王子学习十个单词。	STAGE_1_STARTER	家庭与人物
+w036	man	/mæn/	n.	男人	That tall man is my uncle.	那个高个子男人是我叔叔。	STAGE_1_STARTER	家庭与人物
+w037	woman	/ˈwʊmən/	n.	女人	The woman smiles at the child.	那位女士对孩子微笑。	STAGE_1_STARTER	家庭与人物
+w038	child	/tʃaɪld/	n.	孩子	Every child can learn well.	每个孩子都能学好。	STAGE_1_STARTER	家庭与人物
+w039	people	/ˈpiːpl/	n.	人们	Many people visit the library.	许多人参观图书馆。	STAGE_1_STARTER	家庭与人物
+w040	crown	/kraʊn/	n.	王冠	A golden crown shines on his head.	一顶金王冠在他头上闪耀。	STAGE_1_STARTER	家庭与人物
+w041	one	/wʌn/	num.	一	I have one blue pencil.	我有一支蓝铅笔。	STAGE_1_STARTER	数字与时间
+w042	two	/tuː/	num.	二	Two birds sing in the tree.	两只小鸟在树上唱歌。	STAGE_1_STARTER	数字与时间
+w043	three	/θriː/	num.	三	There are three apples on the plate.	盘子里有三个苹果。	STAGE_1_STARTER	数字与时间
+w044	four	/fɔːr/	num.	四	A table has four legs.	桌子有四条腿。	STAGE_1_STARTER	数字与时间
+w045	five	/faɪv/	num.	五	Give me five, little hero!	击个掌，小英雄！	STAGE_1_STARTER	数字与时间
+w046	six	/sɪks/	num.	六	Six stars shine in the sky.	六颗星星在天空中闪烁。	STAGE_1_STARTER	数字与时间
+w047	seven	/ˈsevən/	num.	七	There are seven days in a week.	一周有七天。	STAGE_1_STARTER	数字与时间
+w048	eight	/eɪt/	num.	八	School starts at eight o'clock.	学校八点钟开始上课。	STAGE_1_STARTER	数字与时间
+w049	nine	/naɪn/	num.	九	I go to bed at nine.	我九点钟去睡觉。	STAGE_1_STARTER	数字与时间
+w050	ten	/ten/	num.	十	Count from one to ten aloud.	大声从一数到十。	STAGE_1_STARTER	数字与时间
+w051	zero	/ˈzɪərəʊ/	num.	零	Water freezes at zero degrees.	水在零度结冰。	STAGE_1_STARTER	数字与时间
+w052	hundred	/ˈhʌndrəd/	num.	百	There are a hundred pages here.	这里有一百页。	STAGE_1_STARTER	数字与时间
+w053	first	/fɜːrst/	num.	第一	Today is my first English lesson.	今天是我第一节英语课。	STAGE_1_STARTER	数字与时间
+w054	today	/təˈdeɪ/	n.	今天	Today is a sunny day.	今天是个晴朗的日子。	STAGE_1_STARTER	数字与时间
+w055	morning	/ˈmɔːrnɪŋ/	n.	早晨	Good morning, little prince!	早上好，小王子！	STAGE_1_STARTER	数字与时间
+w056	afternoon	/ˌæftərˈnuːn/	n.	下午	We play games in the afternoon.	我们下午做游戏。	STAGE_1_STARTER	数字与时间
+w057	evening	/ˈiːvnɪŋ/	n.	傍晚；晚上	We read together in the evening.	我们晚上一起阅读。	STAGE_1_STARTER	数字与时间
+w058	night	/naɪt/	n.	夜晚	The moon glows at night.	月亮在夜晚发光。	STAGE_1_STARTER	数字与时间
+w059	day	/deɪ/	n.	一天；白天	Practice a little every day.	每天练习一点点。	STAGE_1_STARTER	数字与时间
+w060	week	/wiːk/	n.	星期；周	I checked in all week long!	我整整一周都打卡了！	STAGE_1_STARTER	数字与时间
+w061	year	/jɪr/	n.	年	Happy New Year to everyone!	祝大家新年快乐！	STAGE_1_STARTER	数字与时间
+w062	time	/taɪm/	n.	时间	It is time for our story.	到我们讲故事的时间了。	STAGE_1_STARTER	数字与时间
+w063	now	/naʊ/	adv.	现在	Let us start learning now.	我们现在开始学习吧。	STAGE_1_STARTER	数字与时间
+w064	clock	/klɑːk/	n.	时钟	Look at the round wall clock.	看那个圆圆的挂钟。	STAGE_1_STARTER	数字与时间
+w065	red	/red/	adj.	红色的	She wears a red coat.	她穿着一件红大衣。	STAGE_1_STARTER	颜色与形状
+w066	blue	/bluː/	adj.	蓝色的	The sky is clear and blue.	天空清澈湛蓝。	STAGE_1_STARTER	颜色与形状
+w067	yellow	/ˈjeləʊ/	adj.	黄色的	A yellow duck swims in the pond.	一只黄鸭子在池塘里游泳。	STAGE_1_STARTER	颜色与形状
+w068	green	/ɡriːn/	adj.	绿色的	Spring brings green leaves.	春天带来绿叶。	STAGE_1_STARTER	颜色与形状
+w069	orange	/ˈɔːrɪndʒ/	n.	橙色；橙子	I eat a sweet orange after lunch.	午饭后我吃一个甜橙子。	STAGE_1_STARTER	颜色与形状
+w070	black	/blæk/	adj.	黑色的	The black cat has bright eyes.	黑猫有一双明亮的眼睛。	STAGE_1_STARTER	颜色与形状
+w071	white	/waɪt/	adj.	白色的	White snow covers the mountain.	白雪覆盖着高山。	STAGE_1_STARTER	颜色与形状
+w072	brown	/braʊn/	adj.	棕色的	The brown bear likes honey.	棕熊喜欢蜂蜜。	STAGE_1_STARTER	颜色与形状
+w073	pink	/pɪŋk/	adj.	粉色的	Pink flowers bloom in spring.	粉色的花在春天盛开。	STAGE_1_STARTER	颜色与形状
+w074	purple	/ˈpɜːrpl/	adj.	紫色的	She draws a purple butterfly.	她画了一只紫色蝴蝶。	STAGE_1_STARTER	颜色与形状
+w075	gray	/ɡreɪ/	adj.	灰色的	Gray clouds bring gentle rain.	灰色的云带来细雨。	STAGE_1_STARTER	颜色与形状
+w076	gold	/ɡəʊld/	n.	金色；黄金	The medal shines like gold.	这枚勋章像黄金一样闪亮。	STAGE_1_STARTER	颜色与形状
+w077	circle	/ˈsɜːrkl/	n.	圆圈	Draw a big circle on the paper.	在纸上画一个大圆圈。	STAGE_1_STARTER	颜色与形状
+w078	star	/stɑːr/	n.	星星	You earned a golden star today!	你今天赢得了一颗金星！	STAGE_1_STARTER	颜色与形状
+w079	square	/skwer/	n.	正方形；广场	A square has four equal sides.	正方形有四条相等的边。	STAGE_1_STARTER	颜色与形状
+w080	cat	/kæt/	n.	猫	The little cat naps on the chair.	小猫在椅子上打盹。	STAGE_1_STARTER	动物伙伴
+w081	dog	/dɔːɡ/	n.	狗	The friendly dog wags its tail.	友好的小狗摇着尾巴。	STAGE_1_STARTER	动物伙伴
+w082	bird	/bɜːrd/	n.	鸟	A blue bird sits by the window.	一只蓝鸟停在窗边。	STAGE_1_STARTER	动物伙伴
+w083	fish	/fɪʃ/	n.	鱼	Colorful fish swim in the lake.	五彩鱼儿在湖里游动。	STAGE_1_STARTER	动物伙伴
+w084	duck	/dʌk/	n.	鸭子	Three little ducks walk in a line.	三只小鸭子排成一排走。	STAGE_1_STARTER	动物伙伴
+w085	cow	/kaʊ/	n.	奶牛	The cow eats fresh green grass.	奶牛吃新鲜的绿草。	STAGE_1_STARTER	动物伙伴
+w086	pig	/pɪɡ/	n.	猪	The pink pig lives on the farm.	粉红小猪住在农场里。	STAGE_1_STARTER	动物伙伴
+w087	sheep	/ʃiːp/	n.	绵羊	The white sheep has soft wool.	白绵羊有着柔软的羊毛。	STAGE_1_STARTER	动物伙伴
+w088	horse	/hɔːrs/	n.	马	The prince rides a swift horse.	王子骑着一匹骏马。	STAGE_1_STARTER	动物伙伴
+w089	rabbit	/ˈræbɪt/	n.	兔子	The rabbit hops across the field.	兔子蹦蹦跳跳穿过田野。	STAGE_1_STARTER	动物伙伴
+w090	mouse	/maʊs/	n.	老鼠	A tiny mouse hides under the box.	一只小老鼠躲在盒子下面。	STAGE_1_STARTER	动物伙伴
+w091	lion	/ˈlaɪən/	n.	狮子	The lion is king of the forest.	狮子是森林之王。	STAGE_1_STARTER	动物伙伴
+w092	tiger	/ˈtaɪɡər/	n.	老虎	The tiger runs very fast.	老虎跑得非常快。	STAGE_1_STARTER	动物伙伴
+w093	bear	/ber/	n.	熊	The bear sleeps through winter.	熊在冬天里冬眠。	STAGE_1_STARTER	动物伙伴
+w094	monkey	/ˈmʌŋki/	n.	猴子	The monkey climbs up the tall tree.	猴子爬上了高高的树。	STAGE_1_STARTER	动物伙伴
+w095	elephant	/ˈelɪfənt/	n.	大象	The elephant has a long nose.	大象有长长的鼻子。	STAGE_1_STARTER	动物伙伴
+w096	panda	/ˈpændə/	n.	熊猫	The giant panda loves bamboo.	大熊猫喜爱竹子。	STAGE_1_STARTER	动物伙伴
+w097	frog	/frɑːɡ/	n.	青蛙	A green frog jumps onto a leaf.	一只绿青蛙跳到叶子上。	STAGE_1_STARTER	动物伙伴
+w098	bee	/biː/	n.	蜜蜂	The busy bee collects sweet honey.	勤劳的蜜蜂采甜美的花蜜。	STAGE_1_STARTER	动物伙伴
+w099	ant	/ænt/	n.	蚂蚁	A small ant carries a big crumb.	一只小蚂蚁搬着大面包屑。	STAGE_1_STARTER	动物伙伴
+w100	chicken	/ˈtʃɪkɪn/	n.	鸡；鸡肉	The chicken pecks corn in the yard.	小鸡在院子里啄玉米。	STAGE_1_STARTER	动物伙伴
+w101	fox	/fɑːks/	n.	狐狸	The clever fox has a bushy tail.	聪明的狐狸有蓬松的尾巴。	STAGE_1_STARTER	动物伙伴
+w102	wolf	/wʊlf/	n.	狼	A gray wolf howls at the moon.	灰狼对着月亮嚎叫。	STAGE_1_STARTER	动物伙伴
+w103	deer	/dɪr/	n.	鹿	A gentle deer walks in the woods.	一只温顺的小鹿走在林间。	STAGE_1_STARTER	动物伙伴
+w104	snake	/sneɪk/	n.	蛇	The green snake glides silently.	绿蛇静静地滑行。	STAGE_1_STARTER	动物伙伴
+w105	apple	/ˈæpl/	n.	苹果	An apple a day keeps the doctor away.	一天一苹果，医生远离我。	STAGE_1_STARTER	水果与食物
+w106	banana	/bəˈnænə/	n.	香蕉	Peel the yellow banana before eating.	吃之前剥开黄香蕉的皮。	STAGE_1_STARTER	水果与食物
+w107	pear	/per/	n.	梨	This juicy pear tastes delicious.	这个多汁的梨尝起来很美味。	STAGE_1_STARTER	水果与食物
+w108	grape	/ɡreɪp/	n.	葡萄	Purple grapes hang on the vine.	紫葡萄挂在藤蔓上。	STAGE_1_STARTER	水果与食物
+w109	peach	/piːtʃ/	n.	桃子	The soft peach smells so sweet.	软软的桃子闻起来好香甜。	STAGE_1_STARTER	水果与食物
+w110	lemon	/ˈlemən/	n.	柠檬	A lemon tastes sour and fresh.	柠檬尝起来酸酸的又清新。	STAGE_1_STARTER	水果与食物
+w111	water	/ˈwɔːtər/	n.	水	Drink plenty of clean water.	多喝干净的水。	STAGE_1_STARTER	水果与食物
+w112	milk	/mɪlk/	n.	牛奶	Drink a warm glass of milk.	喝一杯热牛奶。	STAGE_1_STARTER	水果与食物
+w113	tea	/tiː/	n.	茶	Grandpa pours a cup of hot tea.	爷爷倒了一杯热茶。	STAGE_1_STARTER	水果与食物
+w114	juice	/dʒuːs/	n.	果汁	I like fresh apple juice.	我喜欢鲜榨苹果汁。	STAGE_1_STARTER	水果与食物
+w115	bread	/bred/	n.	面包	We eat toast and bread for breakfast.	我们早餐吃吐司和面包。	STAGE_1_STARTER	水果与食物
+w116	cake	/keɪk/	n.	蛋糕	Happy birthday! Cut the cake!	生日快乐！切蛋糕啦！	STAGE_1_STARTER	水果与食物
+w117	egg	/eɡ/	n.	鸡蛋	I eat one boiled egg every morning.	我每天早上吃一个水煮蛋。	STAGE_1_STARTER	水果与食物
+w118	rice	/raɪs/	n.	米饭	Rice is a popular food in Asia.	米饭在亚洲很受欢迎。	STAGE_1_STARTER	水果与食物
+w119	meat	/miːt/	n.	肉	Tigers eat meat to stay strong.	老虎吃肉保持强壮。	STAGE_1_STARTER	水果与食物
+w120	soup	/suːp/	n.	汤	Hot vegetable soup warms us up.	热蔬菜汤让我们暖和起来。	STAGE_1_STARTER	水果与食物
+w121	candy	/ˈkændi/	n.	糖果	Do not eat too much sweet candy.	不要吃太多甜糖果。	STAGE_1_STARTER	水果与食物
+w122	ice	/aɪs/	n.	冰	Ice melts when it gets warm.	冰变暖时就会融化。	STAGE_1_STARTER	水果与食物
+w123	cookie	/ˈkʊki/	n.	饼干	She baked chocolate chip cookies.	她烤了巧克力豆饼干。	STAGE_1_STARTER	水果与食物
+w124	noodle	/ˈnuːdl/	n.	面条	Long noodles mean a long life.	长长的面条寓意长寿。	STAGE_1_STARTER	水果与食物
+w125	cheese	/tʃiːz/	n.	奶酪	Mice love yellow cheese.	小老鼠喜欢黄奶酪。	STAGE_1_STARTER	水果与食物
+w126	butter	/ˈbʌtər/	n.	黄油	Spread butter on warm bread.	把黄油涂在热面包上。	STAGE_1_STARTER	水果与食物
+w127	sugar	/ˈʃʊɡər/	n.	糖	Add a spoon of sugar to the cake.	往蛋糕里加一勺糖。	STAGE_1_STARTER	水果与食物
+w128	salt	/sɔːlt/	n.	盐	The soup needs a pinch of salt.	汤里需要一点点盐。	STAGE_1_STARTER	水果与食物
+w129	dinner	/ˈdɪnər/	n.	晚餐	Our family eats dinner at six.	我们家六点吃晚饭。	STAGE_1_STARTER	水果与食物
+w130	head	/hed/	n.	头	Nod your head if you understand.	如果你明白了就点点头。	STAGE_1_STARTER	身体部位
+w131	hair	/her/	n.	头发	Brush your hair every morning.	每天早上梳梳头发。	STAGE_1_STARTER	身体部位
+w132	face	/feɪs/	n.	脸	Wash your face with warm water.	用温水洗脸。	STAGE_1_STARTER	身体部位
+w133	eye	/aɪ/	n.	眼睛	Protect your eyes when reading.	读书时要保护好眼睛。	STAGE_1_STARTER	身体部位
+w134	ear	/ɪr/	n.	耳朵	Listen carefully with both ears.	用双耳仔细倾听。	STAGE_1_STARTER	身体部位
+w135	nose	/nəʊz/	n.	鼻子	Smell the flowers with your nose.	用鼻子闻花香。	STAGE_1_STARTER	身体部位
+w136	mouth	/maʊθ/	n.	嘴巴	Open your mouth and speak English.	张开嘴巴说英语。	STAGE_1_STARTER	身体部位
+w137	tooth	/tuːθ/	n.	牙齿	Brush every tooth before sleep.	睡前刷好每一颗牙齿。	STAGE_1_STARTER	身体部位
+w138	hand	/hænd/	n.	手	Raise your hand to answer.	举手回答问题。	STAGE_1_STARTER	身体部位
+w139	arm	/ɑːrm/	n.	手臂	Wave your arm to say hello.	挥挥手臂打招呼。	STAGE_1_STARTER	身体部位
+w140	leg	/leɡ/	n.	腿	Run fast with strong legs.	用强壮的双腿快跑。	STAGE_1_STARTER	身体部位
+w141	foot	/fʊt/	n.	脚	He kicked the ball with his foot.	他用脚踢球。	STAGE_1_STARTER	身体部位
+w142	finger	/ˈfɪŋɡər/	n.	手指	Count the numbers on your fingers.	用手指头数数字。	STAGE_1_STARTER	身体部位
+w143	back	/bæk/	n.	背部；后面	Sit straight with a flat back.	坐直，背部挺平。	STAGE_1_STARTER	身体部位
+w144	heart	/hɑːrt/	n.	心脏；心	Read with all your heart.	全心全意地阅读。	STAGE_1_STARTER	身体部位
+w145	neck	/nek/	n.	脖子	A giraffe has a very long neck.	长颈鹿有很长的脖子。	STAGE_1_STARTER	身体部位
+w146	body	/ˈbɑːdi/	n.	身体	Exercise keeps your body healthy.	运动让你的身体健康。	STAGE_1_STARTER	身体部位
+w147	knee	/niː/	n.	膝盖	Bend your knee when you jump.	跳跃时弯曲膝盖。	STAGE_1_STARTER	身体部位
+w148	shoulder	/ˈʃəʊldər/	n.	肩膀	Carry your backpack on your shoulder.	把书包背在肩膀上。	STAGE_1_STARTER	身体部位
+w149	skin	/skɪn/	n.	皮肤	Drink water for healthy skin.	喝水有益皮肤健康。	STAGE_1_STARTER	身体部位
+w150	be	/biː/	v.	是；成为	Be brave and keep trying!	勇敢一点，继续努力！	STAGE_1_STARTER	基础动词
+w151	have	/hæv/	v.	有	I have fifteen new words today.	我今天有十五个新单词。	STAGE_1_STARTER	基础动词
+w152	do	/duː/	v.	做	Do your best every single day.	每一天都要做到最好。	STAGE_1_STARTER	基础动词
+w153	go	/ɡəʊ/	v.	去；走	Let us go to the castle!	我们去城堡吧！	STAGE_1_STARTER	基础动词
+w154	come	/kʌm/	v.	来	Come and join the reading club.	来加入阅读俱乐部吧。	STAGE_1_STARTER	基础动词
+w155	see	/siː/	v.	看见	I see a bright rainbow outside.	我看见外面有道亮丽的彩虹。	STAGE_1_STARTER	基础动词
+w156	look	/lʊk/	v.	看	Look at the picture carefully.	仔细看这幅画。	STAGE_1_STARTER	基础动词
+w157	watch	/wɑːtʃ/	v.	观看	Watch the birds fly in the sky.	看小鸟在天空中飞翔。	STAGE_1_STARTER	基础动词
+w158	hear	/hɪr/	v.	听见	Can you hear the gentle wind?	你能听见微风的声音吗？	STAGE_1_STARTER	基础动词
+w159	listen	/ˈlɪsn/	v.	听	Listen to the English pronunciation.	听英语发音。	STAGE_1_STARTER	基础动词
+w160	say	/seɪ/	v.	说	Say the word after the prince.	跟着王子念这个单词。	STAGE_1_STARTER	基础动词
+w161	speak	/spiːk/	v.	讲话；说	Speak slowly and clearly.	说得慢一些、清楚一些。	STAGE_1_STARTER	基础动词
+w162	talk	/tɔːk/	v.	交谈	Friends talk about fun books.	朋友们聊有趣的书。	STAGE_1_STARTER	基础动词
+w163	read	/riːd/	v.	阅读	Read five pages before dinner.	晚饭前读五页书。	STAGE_1_STARTER	基础动词
+w164	write	/raɪt/	v.	写	Write down the hard words.	把难写的单词记下来。	STAGE_1_STARTER	基础动词
+w165	eat	/iːt/	v.	吃	Eat healthy fruit every day.	每天吃健康的水果。	STAGE_1_STARTER	基础动词
+w166	drink	/drɪŋk/	v.	喝	Drink milk for strong bones.	喝牛奶强壮骨骼。	STAGE_1_STARTER	基础动词
+w167	sleep	/sliːp/	v.	睡觉	Sleep early for a fresh morning.	早睡才能拥有清新的早晨。	STAGE_1_STARTER	基础动词
+w168	wake	/weɪk/	v.	醒来	Wake up and greet the sun!	醒来迎接太阳吧！	STAGE_1_STARTER	基础动词
+w169	walk	/wɔːk/	v.	走；散步	Walk slowly in the park.	在公园里慢慢散步。	STAGE_1_STARTER	基础动词
+w170	run	/rʌn/	v.	跑	Run across the sunny grass.	跑过阳光照耀的草地。	STAGE_1_STARTER	基础动词
+w171	jump	/dʒʌmp/	v.	跳	Jump high like a happy frog.	像快乐的青蛙一样跳高。	STAGE_1_STARTER	基础动词
+w172	play	/pleɪ/	v.	玩耍；演奏	Play word games with friends.	和朋友一起玩单词游戏。	STAGE_1_STARTER	基础动词
+w173	sing	/sɪŋ/	v.	唱歌	Sing the alphabet song aloud.	大声唱字母歌。	STAGE_1_STARTER	基础动词
+w174	dance	/dæns/	v.	跳舞	They dance around the hall.	他们在大厅里跳舞。	STAGE_1_STARTER	基础动词
+w175	draw	/drɔː/	v.	画画	Draw a castle with gold pens.	用金笔画一座城堡。	STAGE_1_STARTER	基础动词
+w176	love	/lʌv/	v.	热爱；喜欢	I love learning new English words.	我热爱学习新的英语单词。	STAGE_1_STARTER	基础动词
+w177	like	/laɪk/	v.	喜欢	Do you like fairy tales?	你喜欢童话故事吗？	STAGE_1_STARTER	基础动词
+w178	want	/wɑːnt/	v.	想要	I want to win the gold medal.	我想赢得金色勋章。	STAGE_1_STARTER	基础动词
+w179	need	/niːd/	v.	需要	Plants need water and sunlight.	植物需要水和阳光。	STAGE_1_STARTER	基础动词
+w180	big	/bɪɡ/	adj.	大的	A big tree gives cool shade.	大树带来凉爽的树荫。	STAGE_1_STARTER	基础形容词
+w181	small	/smɔːl/	adj.	小的	A small step leads to big success.	一小步通向大成功。	STAGE_1_STARTER	基础形容词
+w182	tall	/tɔːl/	adj.	高的	The castle tower is very tall.	城堡高塔非常高。	STAGE_1_STARTER	基础形容词
+w183	short	/ʃɔːrt/	adj.	短的；矮的	Read a short story tonight.	今晚读一个短故事。	STAGE_1_STARTER	基础形容词
+w184	long	/lɔːŋ/	adj.	长的	A river flows a long way.	河流流淌了很长的路。	STAGE_1_STARTER	基础形容词
+w185	good	/ɡʊd/	adj.	好的	You did a very good job!	你做得非常棒！	STAGE_1_STARTER	基础形容词
+w186	bad	/bæd/	adj.	坏的	Stay indoors in bad weather.	坏天气时待在室内。	STAGE_1_STARTER	基础形容词
+w187	happy	/ˈhæpi/	adj.	快乐的	The prince feels happy today.	王子今天感到很快乐。	STAGE_1_STARTER	基础形容词
+w188	sad	/sæd/	adj.	难过的	Do not be sad over one mistake.	不要为一次错误感到难过。	STAGE_1_STARTER	基础形容词
+w189	new	/nuː/	adj.	新的	Open a brand new chapter today.	今天开启全新的一章。	STAGE_1_STARTER	基础形容词
+w190	old	/əʊld/	adj.	旧的；老的	That old library holds many tales.	那座古老的图书馆藏着许多故事。	STAGE_1_STARTER	基础形容词
+w191	hot	/hɑːt/	adj.	热的	Summer afternoons are often hot.	夏天的下午常常很热。	STAGE_1_STARTER	基础形容词
+w192	cold	/kəʊld/	adj.	冷的	Wear a scarf on cold days.	冷天要戴围巾。	STAGE_1_STARTER	基础形容词
+w193	warm	/wɔːrm/	adj.	温暖的	Sunshine feels warm and bright.	阳光让人感到温暖明亮。	STAGE_1_STARTER	基础形容词
+w194	cool	/kuːl/	adj.	凉爽的；酷的	Autumn wind feels cool.	秋风让人觉得凉爽。	STAGE_1_STARTER	基础形容词
+w195	fast	/fæst/	adj.	快的	Rabbits run very fast.	兔子跑得非常快。	STAGE_1_STARTER	基础形容词
+w196	slow	/sləʊ/	adj.	慢的	Use slow speed to hear clearly.	用慢速听得更清楚。	STAGE_1_STARTER	基础形容词
+w197	clean	/kliːn/	adj.	干净的	Keep your study desk clean.	保持你的书桌干净。	STAGE_1_STARTER	基础形容词
+w198	nice	/naɪs/	adj.	美好的；友好的	Have a nice day at school!	祝你在学校度过美好的一天！	STAGE_1_STARTER	基础形容词
+w199	cute	/kjuːt/	adj.	可爱的	Look at the cute little kitten.	看那只可爱的小猫咪。	STAGE_1_STARTER	基础形容词
+w200	bright	/braɪt/	adj.	明亮的；聪明的	A bright sun shines above us.	明亮的太阳照耀着我们。	STAGE_1_STARTER	基础形容词
+w201	school	/skuːl/	n.	学校	I walk to school every morning.	我每天早上步行去学校。	STAGE_2_PRIMARY	学校与学习
+w202	class	/klæs/	n.	班级；课	Our English class is lively.	我们的英语课很生动。	STAGE_2_PRIMARY	学校与学习
+w203	classroom	/ˈklæsruːm/	n.	教室	Clean the classroom after school.	放学后打扫教室。	STAGE_2_PRIMARY	学校与学习
+w204	book	/bʊk/	n.	书	Hold your favorite book with care.	小心捧起你最喜欢的书。	STAGE_2_PRIMARY	学校与学习
+w205	pen	/pen/	n.	钢笔	Write neatly with a blue pen.	用蓝钢笔工整地书写。	STAGE_2_PRIMARY	学校与学习
+w206	pencil	/ˈpensl/	n.	铅笔	Sharpen your pencil before drawing.	画画前削好铅笔。	STAGE_2_PRIMARY	学校与学习
+w207	ruler	/ˈruːlər/	n.	尺子	Draw a straight line with a ruler.	用尺子画一条直线。	STAGE_2_PRIMARY	学校与学习
+w208	eraser	/ɪˈreɪzər/	n.	橡皮	Use an eraser to fix mistakes.	用橡皮擦掉错误。	STAGE_2_PRIMARY	学校与学习
+w209	bag	/bæɡ/	n.	书包；袋子	Pack your school bag tonight.	今晚整理好你的书包。	STAGE_2_PRIMARY	学校与学习
+w210	desk	/desk/	n.	书桌	Put your notebook on the desk.	把笔记本放在书桌上。	STAGE_2_PRIMARY	学校与学习
+w211	chair	/tʃer/	n.	椅子	Pull the chair close to the desk.	把椅子拉近书桌。	STAGE_2_PRIMARY	学校与学习
+w212	paper	/ˈpeɪpər/	n.	纸	Fold the paper into a boat.	把纸折成一只小船。	STAGE_2_PRIMARY	学校与学习
+w213	page	/peɪdʒ/	n.	页	Turn to page ten in your book.	翻到书的第十页。	STAGE_2_PRIMARY	学校与学习
+w214	word	/wɜːrd/	n.	单词；话语	Learn fifteen words every day.	每天学习十五个单词。	STAGE_2_PRIMARY	学校与学习
+w215	letter	/ˈletər/	n.	字母；信	A is the first English letter.	A是第一个英文字母。	STAGE_2_PRIMARY	学校与学习
+w216	story	/ˈstɔːri/	n.	故事	Tell me a bedtime story.	给我讲个睡前故事吧。	STAGE_2_PRIMARY	学校与学习
+w217	homework	/ˈhəʊmwɜːrk/	n.	家庭作业	Finish your homework before play.	玩耍前先完成作业。	STAGE_2_PRIMARY	学校与学习
+w218	test	/test/	n.	测验	Pass the spelling test with ease!	轻松通过拼写小测验！	STAGE_2_PRIMARY	学校与学习
+w219	grade	/ɡreɪd/	n.	年级；成绩	She studies in grade four.	她在四年级学习。	STAGE_2_PRIMARY	学校与学习
+w220	lesson	/ˈlesn/	n.	课程；教训	Review today's lesson tonight.	今晚复习今天的课程。	STAGE_2_PRIMARY	学校与学习
+w221	math	/mæθ/	n.	数学	Math puzzles train our minds.	数学谜题锻炼我们的思维。	STAGE_2_PRIMARY	学校与学习
+w222	music	/ˈmjuːzɪk/	n.	音乐	Soft music helps us relax.	轻柔的音乐帮助我们放松。	STAGE_2_PRIMARY	学校与学习
+w223	art	/ɑːrt/	n.	美术；艺术	We paint landscapes in art class.	我们在美术课上画风景。	STAGE_2_PRIMARY	学校与学习
+w224	sport	/spɔːrt/	n.	运动	Swimming is my favorite sport.	游泳是我最喜欢的运动。	STAGE_2_PRIMARY	学校与学习
+w225	map	/mæp/	n.	地图	Find the castle on the map.	在地图上找到城堡。	STAGE_2_PRIMARY	学校与学习
+w226	card	/kɑːrd/	n.	卡片	Flash cards help memory grow.	单词卡片帮助记忆提升。	STAGE_2_PRIMARY	学校与学习
+w227	note	/nəʊt/	n.	笔记；便条	Keep a neat study note.	记一份整洁的学习笔记。	STAGE_2_PRIMARY	学校与学习
+w228	board	/bɔːrd/	n.	黑板；木板	Look at the words on the board.	看黑板上的单词。	STAGE_2_PRIMARY	学校与学习
+w229	library	/ˈlaɪbreri/	n.	图书馆	Stay quiet inside the library.	在图书馆里保持安静。	STAGE_2_PRIMARY	学校与学习
+w230	club	/klʌb/	n.	俱乐部	Join the after-school reading club.	加入课后阅读俱乐部。	STAGE_2_PRIMARY	学校与学习
+w231	home	/həʊm/	n.	家	There is no place like home.	金窝银窝不如自己的家。	STAGE_2_PRIMARY	家居与房间
+w232	house	/haʊs/	n.	房子	They live in a warm house.	他们住在一座温暖的房子里。	STAGE_2_PRIMARY	家居与房间
+w233	room	/ruːm/	n.	房间	Tidy your room every weekend.	每个周末整理房间。	STAGE_2_PRIMARY	家居与房间
+w234	door	/dɔːr/	n.	门	Knock before opening the door.	开门前先敲门。	STAGE_2_PRIMARY	家居与房间
+w235	window	/ˈwɪndəʊ/	n.	窗户	Sunlight enters through the window.	阳光透过窗户照进来。	STAGE_2_PRIMARY	家居与房间
+w236	bed	/bed/	n.	床	Make your bed every morning.	每天早上整理床铺。	STAGE_2_PRIMARY	家居与房间
+w237	table	/ˈteɪbl/	n.	桌子	Set the bowls on the table.	把碗摆在桌子上。	STAGE_2_PRIMARY	家居与房间
+w238	sofa	/ˈsəʊfə/	n.	沙发	Sit on the soft sofa to read.	坐在柔软的沙发上读书。	STAGE_2_PRIMARY	家居与房间
+w239	lamp	/læmp/	n.	台灯	Turn on the reading lamp at dusk.	黄昏时打开阅读台灯。	STAGE_2_PRIMARY	家居与房间
+w240	mirror	/ˈmɪrər/	n.	镜子	Smile at yourself in the mirror.	对着镜子里的自己微笑。	STAGE_2_PRIMARY	家居与房间
+w241	key	/kiː/	n.	钥匙；关键	Practice is the key to success.	练习是成功的关键。	STAGE_2_PRIMARY	家居与房间
+w242	box	/bɑːks/	n.	盒子	Store your treasures in this box.	把你的宝贝放进这个盒子里。	STAGE_2_PRIMARY	家居与房间
+w243	cup	/kʌp/	n.	杯子	Drink water from a clean cup.	用干净的杯子喝水。	STAGE_2_PRIMARY	家居与房间
+w244	glass	/ɡlæs/	n.	玻璃杯；玻璃	Be careful with the glass cup.	小心玻璃杯。	STAGE_2_PRIMARY	家居与房间
+w245	plate	/pleɪt/	n.	盘子	Put the fresh fruit on the plate.	把新鲜水果放在盘子里。	STAGE_2_PRIMARY	家居与房间
+w246	bowl	/bəʊl/	n.	碗	A bowl of rice gives us energy.	一碗米饭给我们提供能量。	STAGE_2_PRIMARY	家居与房间
+w247	spoon	/spuːn/	n.	勺子	Eat soup slowly with a spoon.	用勺子慢慢喝汤。	STAGE_2_PRIMARY	家居与房间
+w248	fork	/fɔːrk/	n.	叉子	Hold the fork in your left hand.	左手拿叉子。	STAGE_2_PRIMARY	家居与房间
+w249	knife	/naɪf/	n.	刀	Use a butter knife safely.	安全地使用黄油刀。	STAGE_2_PRIMARY	家居与房间
+w250	wall	/wɔːl/	n.	墙	Hang the calendar on the wall.	把日历挂在墙上。	STAGE_2_PRIMARY	家居与房间
+w251	floor	/flɔːr/	n.	地板；楼层	Do not leave toys on the floor.	不要把玩具丢在地板上。	STAGE_2_PRIMARY	家居与房间
+w252	roof	/ruːf/	n.	屋顶	Red tiles cover the castle roof.	红瓦覆盖着城堡的屋顶。	STAGE_2_PRIMARY	家居与房间
+w253	garden	/ˈɡɑːrdn/	n.	花园	Butterflies dance in the garden.	蝴蝶在花园里起舞。	STAGE_2_PRIMARY	家居与房间
+w254	yard	/jɑːrd/	n.	院子	A big oak stands in the yard.	院子里矗立着一棵大橡树。	STAGE_2_PRIMARY	家居与房间
+w255	kitchen	/ˈkɪtʃɪn/	n.	厨房	Mom is baking bread in the kitchen.	妈妈正在厨房里烤面包。	STAGE_2_PRIMARY	家居与房间
+w256	hat	/hæt/	n.	帽子	Wear a sun hat at the beach.	在海滩上戴遮阳帽。	STAGE_2_PRIMARY	服饰与穿戴
+w257	cap	/kæp/	n.	鸭舌帽	He wears a blue baseball cap.	他戴着一顶蓝色棒球帽。	STAGE_2_PRIMARY	服饰与穿戴
+w258	coat	/kəʊt/	n.	外套	Button up your warm winter coat.	扣好你暖和的冬衣。	STAGE_2_PRIMARY	服饰与穿戴
+w259	shirt	/ʃɜːrt/	n.	衬衫	Put on a crisp white shirt.	穿上整洁的白衬衫。	STAGE_2_PRIMARY	服饰与穿戴
+w260	dress	/dres/	n.	连衣裙	She chose a blue party dress.	她选了一条蓝色派对裙。	STAGE_2_PRIMARY	服饰与穿戴
+w261	skirt	/skɜːrt/	n.	短裙	Her yellow skirt sways in the wind.	她的黄裙子随风飘扬。	STAGE_2_PRIMARY	服饰与穿戴
+w262	pants	/pænts/	n.	裤子	These cotton pants feel comfy.	这条棉裤穿起来很舒服。	STAGE_2_PRIMARY	服饰与穿戴
+w263	shoe	/ʃuː/	n.	鞋子	Tie your shoe laces tightly.	把鞋带系紧。	STAGE_2_PRIMARY	服饰与穿戴
+w264	sock	/sɑːk/	n.	袜子	Find the matching blue sock.	找到另一只配套的蓝袜子。	STAGE_2_PRIMARY	服饰与穿戴
+w265	glove	/ɡlʌv/	n.	手套	Warm gloves protect your hands.	保暖手套保护你的双手。	STAGE_2_PRIMARY	服饰与穿戴
+w266	scarf	/skɑːrf/	n.	围巾	Wrap a soft scarf around your neck.	在脖子上围一条柔软的围巾。	STAGE_2_PRIMARY	服饰与穿戴
+w267	glasses	/ˈɡlæsɪz/	n.	眼镜	Wear reading glasses if needed.	如果需要就戴上阅读眼镜。	STAGE_2_PRIMARY	服饰与穿戴
+w268	pocket	/ˈpɑːkɪt/	n.	口袋	Keep your keys in your pocket.	把钥匙放在口袋里。	STAGE_2_PRIMARY	服饰与穿戴
+w269	button	/ˈbʌtn/	n.	纽扣；按钮	Press the gold button to listen.	按下金色按钮听发音。	STAGE_2_PRIMARY	服饰与穿戴
+w270	belt	/belt/	n.	腰带	Fasten your seat belt in the car.	在车里系好安全带。	STAGE_2_PRIMARY	服饰与穿戴
+w271	boot	/buːt/	n.	靴子	Rain boots keep your feet dry.	雨靴让你的双脚保持干爽。	STAGE_2_PRIMARY	服饰与穿戴
+w272	sweater	/ˈswetər/	n.	毛衣	A wool sweater keeps out the chill.	羊毛衫可以御寒。	STAGE_2_PRIMARY	服饰与穿戴
+w273	jacket	/ˈdʒækɪt/	n.	夹克	Take a light jacket for the evening.	带件薄夹克晚上穿。	STAGE_2_PRIMARY	服饰与穿戴
+w274	uniform	/ˈjuːnɪfɔːrm/	n.	校服；制服	Students wear their school uniform.	学生们穿着校服。	STAGE_2_PRIMARY	服饰与穿戴
+w275	towel	/ˈtaʊəl/	n.	毛巾	Dry your hands with a clean towel.	用干净的毛巾擦干手。	STAGE_2_PRIMARY	服饰与穿戴
+w276	sun	/sʌn/	n.	太阳	The sun rises in the east.	太阳从东方升起。	STAGE_2_PRIMARY	天气与自然
+w277	moon	/muːn/	n.	月亮	The full moon looks like a plate.	满月看起来像个盘子。	STAGE_2_PRIMARY	天气与自然
+w278	sky	/skaɪ/	n.	天空	Clouds drift across the blue sky.	云朵飘过蓝天。	STAGE_2_PRIMARY	天气与自然
+w279	cloud	/klaʊd/	n.	云	That white cloud looks like a sheep.	那朵白云看起来像只绵羊。	STAGE_2_PRIMARY	天气与自然
+w280	rain	/reɪn/	n.	雨	Gentle rain waters the young trees.	细雨滋润着小树苗。	STAGE_2_PRIMARY	天气与自然
+w281	snow	/snəʊ/	n.	雪	Children love playing in fresh snow.	孩子们喜欢在初雪里玩耍。	STAGE_2_PRIMARY	天气与自然
+w282	wind	/wɪnd/	n.	风	The spring wind flies our kite.	春风把我们的风筝放飞。	STAGE_2_PRIMARY	天气与自然
+w283	storm	/stɔːrm/	n.	暴风雨	Stay safe indoors during a storm.	暴风雨时待在安全的室内。	STAGE_2_PRIMARY	天气与自然
+w284	rainbow	/ˈreɪnbəʊ/	n.	彩虹	A seven-color rainbow appears!	一道七色彩虹出现了！	STAGE_2_PRIMARY	天气与自然
+w285	tree	/triː/	n.	树	Plant a young tree this spring.	今年春天种一棵小树吧。	STAGE_2_PRIMARY	天气与自然
+w286	flower	/ˈflaʊər/	n.	花朵	Give Mom a bright flower.	送给妈妈一朵鲜花。	STAGE_2_PRIMARY	天气与自然
+w287	grass	/ɡræs/	n.	草	Do not step on the green grass.	不要踩踏绿草地。	STAGE_2_PRIMARY	天气与自然
+w288	leaf	/liːf/	n.	树叶	A golden leaf falls to the ground.	一片金色的树叶落到地上。	STAGE_2_PRIMARY	天气与自然
+w289	river	/ˈrɪvər/	n.	河流	A clear river winds past the town.	一条清澈的河流蜿蜒流过小镇。	STAGE_2_PRIMARY	天气与自然
+w290	lake	/leɪk/	n.	湖泊	We row a boat on the calm lake.	我们在平静的湖面上划船。	STAGE_2_PRIMARY	天气与自然
+w291	sea	/siː/	n.	大海	Shells wash up from the blue sea.	贝壳从蓝色的大海被冲上岸。	STAGE_2_PRIMARY	天气与自然
+w292	ocean	/ˈəʊʃn/	n.	海洋	Whales swim across the deep ocean.	鲸鱼游过深邃的海洋。	STAGE_2_PRIMARY	天气与自然
+w293	mountain	/ˈmaʊntn/	n.	高山	Climb to the top of the mountain.	爬到山顶上去。	STAGE_2_PRIMARY	天气与自然
+w294	hill	/hɪl/	n.	小山	Our castle stands on a green hill.	我们的城堡建在青山上。	STAGE_2_PRIMARY	天气与自然
+w295	rock	/rɑːk/	n.	岩石	Sit on a flat rock to rest.	坐在平坦的石头上休息。	STAGE_2_PRIMARY	天气与自然
+w296	sand	/sænd/	n.	沙子	Build a sand castle on the beach.	在海滩上堆一座沙堡。	STAGE_2_PRIMARY	天气与自然
+w297	fire	/ˈfaɪər/	n.	火	Never play with matches or fire.	千万不要玩火柴或火。	STAGE_2_PRIMARY	天气与自然
+w298	earth	/ɜːrθ/	n.	地球；泥土	Protect our beautiful blue Earth.	保护我们美丽的蓝色地球。	STAGE_2_PRIMARY	天气与自然
+w299	air	/er/	n.	空气	Fresh morning air feels great.	清新的晨间空气棒极了。	STAGE_2_PRIMARY	天气与自然
+w300	light	/laɪt/	n.	光；灯	A golden light fills the room.	金色的光芒照亮了房间。	STAGE_2_PRIMARY	天气与自然
+w301	city	/ˈsɪti/	n.	城市	Museums make the city lively.	博物馆让城市充满活力。	STAGE_2_PRIMARY	城市与交通
+w302	town	/taʊn/	n.	小镇	Everyone greets friends in town.	镇上每个人都会向朋友问好。	STAGE_2_PRIMARY	城市与交通
+w303	village	/ˈvɪlɪdʒ/	n.	村庄	A quiet village sits in the valley.	一个宁静的村庄坐落在山谷里。	STAGE_2_PRIMARY	城市与交通
+w304	street	/striːt/	n.	街道	Look both ways before crossing the street.	过马路前向两边看。	STAGE_2_PRIMARY	城市与交通
+w305	road	/rəʊd/	n.	道路	This smooth road leads to school.	这条平坦的路通往学校。	STAGE_2_PRIMARY	城市与交通
+w306	bridge	/brɪdʒ/	n.	桥	Walk across the stone bridge.	走过这座石桥。	STAGE_2_PRIMARY	城市与交通
+w307	park	/pɑːrk/	n.	公园	Let us fly kites in the park.	我们去公园放风筝吧。	STAGE_2_PRIMARY	城市与交通
+w308	zoo	/zuː/	n.	动物园	We saw pandas at the city zoo.	我们在市动物园看到了熊猫。	STAGE_2_PRIMARY	城市与交通
+w309	shop	/ʃɑːp/	n.	商店	Buy colorful crayons at the shop.	去商店买彩色蜡笔。	STAGE_2_PRIMARY	城市与交通
+w310	store	/stɔːr/	n.	商店；百货店	The bookstore opens at nine.	书店九点开门。	STAGE_2_PRIMARY	城市与交通
+w311	market	/ˈmɑːrkɪt/	n.	市场	Fresh fruit fills the morning market.	早市上摆满了新鲜水果。	STAGE_2_PRIMARY	城市与交通
+w312	hospital	/ˈhɑːspɪtl/	n.	医院	Doctors work hard in the hospital.	医生们在医院里辛勤工作。	STAGE_2_PRIMARY	城市与交通
+w313	bank	/bæŋk/	n.	银行；河岸	Save coins inside your piggy bank.	把硬币存进存钱罐里。	STAGE_2_PRIMARY	城市与交通
+w314	hotel	/həʊˈtel/	n.	旅馆；酒店	Travelers rest at the cozy hotel.	旅客们在舒适的酒店休息。	STAGE_2_PRIMARY	城市与交通
+w315	farm	/fɑːrm/	n.	农场	Cows and sheep live on the farm.	奶牛和绵羊住在农场里。	STAGE_2_PRIMARY	城市与交通
+w316	bus	/bʌs/	n.	公交车	Wait in line for the school bus.	排队等候校车。	STAGE_2_PRIMARY	城市与交通
+w317	car	/kɑːr/	n.	汽车	Dad drives a blue family car.	爸爸开着一辆蓝色的家用汽车。	STAGE_2_PRIMARY	城市与交通
+w318	bike	/baɪk/	n.	自行车	Ride your bike on the bike lane.	在自行车道上骑车。	STAGE_2_PRIMARY	城市与交通
+w319	train	/treɪn/	n.	火车	The high-speed train arrives on time.	高铁准点到达。	STAGE_2_PRIMARY	城市与交通
+w320	plane	/pleɪn/	n.	飞机	The silver plane flies above clouds.	银色飞机飞越云层。	STAGE_2_PRIMARY	城市与交通
+w321	boat	/bəʊt/	n.	小船	Paddle the wooden boat gently.	轻轻划动木船。	STAGE_2_PRIMARY	城市与交通
+w322	ship	/ʃɪp/	n.	轮船	A giant ship sails across the sea.	一艘巨轮驶越大海。	STAGE_2_PRIMARY	城市与交通
+w323	truck	/trʌk/	n.	卡车	A red truck carries fresh apples.	一辆红卡车运送新鲜苹果。	STAGE_2_PRIMARY	城市与交通
+w324	subway	/ˈsʌbweɪ/	n.	地铁	Take the subway to avoid traffic.	乘地铁可以避开堵车。	STAGE_2_PRIMARY	城市与交通
+w325	station	/ˈsteɪʃn/	n.	车站	Meet me at the train station gate.	在火车站门口见我。	STAGE_2_PRIMARY	城市与交通
+w326	give	/ɡɪv/	v.	给	Give your friend a helpful hand.	向朋友伸出援手。	STAGE_2_PRIMARY	动作与日常
+w327	take	/teɪk/	v.	拿；乘坐	Take an umbrella just in case.	带把伞以防万一。	STAGE_2_PRIMARY	动作与日常
+w328	get	/ɡet/	v.	得到；到达	Get ready for the next challenge!	准备好迎接下一个挑战吧！	STAGE_2_PRIMARY	动作与日常
+w329	make	/meɪk/	v.	制作；使	Make a wish before blowing candles.	吹蜡烛前许个愿。	STAGE_2_PRIMARY	动作与日常
+w330	put	/pʊt/	v.	放	Put the books back on the shelf.	把书放回书架上。	STAGE_2_PRIMARY	动作与日常
+w331	keep	/kiːp/	v.	保持；保存	Keep your daily check-in streak!	保持你的每日打卡连胜！	STAGE_2_PRIMARY	动作与日常
+w332	hold	/həʊld/	v.	握住；举行	The prince holds an open book.	王子捧着一本打开的书。	STAGE_2_PRIMARY	动作与日常
+w333	open	/ˈəʊpən/	v.	打开	Open the app and learn fifteen words.	打开应用学习十五个单词。	STAGE_2_PRIMARY	动作与日常
+w334	close	/kləʊz/	v.	关闭	Close the door quietly behind you.	随手轻轻关上门。	STAGE_2_PRIMARY	动作与日常
+w335	turn	/tɜːrn/	v.	转动；变成	Turn the page to continue reading.	翻页继续阅读。	STAGE_2_PRIMARY	动作与日常
+w336	push	/pʊʃ/	v.	推	Push the door to enter the hall.	推门进入大厅。	STAGE_2_PRIMARY	动作与日常
+w337	pull	/pʊl/	v.	拉	Pull the handle gently toward you.	轻轻把把手朝你拉。	STAGE_2_PRIMARY	动作与日常
+w338	sit	/sɪt/	v.	坐	Sit comfortably when studying.	学习时坐姿要舒适。	STAGE_2_PRIMARY	动作与日常
+w339	stand	/stænd/	v.	站立	Stand up and stretch your arms!	站起来伸展一下手臂吧！	STAGE_2_PRIMARY	动作与日常
+w340	wait	/weɪt/	v.	等待	Wait patiently for your turn.	耐心地等待轮到你。	STAGE_2_PRIMARY	动作与日常
+w341	help	/help/	v.	帮助	Helping others brings joy.	帮助别人能带来快乐。	STAGE_2_PRIMARY	动作与日常
+w342	work	/wɜːrk/	v.	工作；起作用	Hard work always pays off.	努力付出总会有回报。	STAGE_2_PRIMARY	动作与日常
+w343	study	/ˈstʌdi/	v.	学习；书房	Study fifteen minutes every night.	每晚学习十五分钟。	STAGE_2_PRIMARY	动作与日常
+w344	learn	/lɜːrn/	v.	学习	Learn English with joy and confidence.	带着快乐与自信学英语。	STAGE_2_PRIMARY	动作与日常
+w345	teach	/tiːtʃ/	v.	教	Teach your friend a new phrase.	教你的朋友一个新短语。	STAGE_2_PRIMARY	动作与日常
+w346	think	/θɪŋk/	v.	思考；认为	Think carefully before answering.	回答前仔细想一想。	STAGE_2_PRIMARY	动作与日常
+w347	know	/nəʊ/	v.	知道；认识	Now you know fifty new words!	现在你已经认识五十个新词了！	STAGE_2_PRIMARY	动作与日常
+w348	find	/faɪnd/	v.	找到	Find the right meaning below.	在下面找出正确的释义。	STAGE_2_PRIMARY	动作与日常
+w349	lose	/luːz/	v.	丢失；输	Never lose your curiosity!	永远不要丢掉你的好奇心！	STAGE_2_PRIMARY	动作与日常
+w350	buy	/baɪ/	v.	买	Buy a notebook for English notes.	买一本英语笔记本。	STAGE_2_PRIMARY	动作与日常
+w351	sell	/sel/	v.	卖	They sell fresh peaches here.	这里卖新鲜的桃子。	STAGE_2_PRIMARY	动作与日常
+w352	pay	/peɪ/	v.	支付；注意	Pay attention to the spelling!	注意拼写哦！	STAGE_2_PRIMARY	动作与日常
+w353	send	/send/	v.	发送；寄	Send a postcard to your grandma.	给奶奶寄一张明信片。	STAGE_2_PRIMARY	动作与日常
+w354	bring	/brɪŋ/	v.	带来	Bring your smile to class today.	今天把微笑带到课堂上。	STAGE_2_PRIMARY	动作与日常
+w355	carry	/ˈkæri/	v.	搬运；携带	Carry your books in a backpack.	把书装在双肩包里背着。	STAGE_2_PRIMARY	动作与日常
+w356	wash	/wɑːʃ/	v.	洗	Wash the apples before eating.	吃苹果前先洗一洗。	STAGE_2_PRIMARY	动作与日常
+w357	cook	/kʊk/	v.	烹饪	Dad loves to cook noodles for us.	爸爸喜欢给我们煮面条。	STAGE_2_PRIMARY	动作与日常
+w358	cut	/kʌt/	v.	切；剪	Cut the paper star carefully.	小心剪下纸星星。	STAGE_2_PRIMARY	动作与日常
+w359	break	/breɪk/	v.	打破；休息	Take a short break after reading.	阅读后休息一会儿。	STAGE_2_PRIMARY	动作与日常
+w360	fix	/fɪks/	v.	修理；改正	Fix wrong words in the notebook.	在错题本里订正错词。	STAGE_2_PRIMARY	动作与日常
+w361	start	/stɑːrt/	v.	开始	Start today's mission right now!	马上开始今天的任务吧！	STAGE_2_PRIMARY	动作与日常
+w362	stop	/stɑːp/	v.	停止	Stop at the red traffic light.	红灯时停下来。	STAGE_2_PRIMARY	动作与日常
+w363	finish	/ˈfɪnɪʃ/	v.	完成	Finish all fifteen words to check in.	完成全部十五个词即可打卡。	STAGE_2_PRIMARY	动作与日常
+w364	try	/traɪ/	v.	尝试	Try spelling this word once more.	再试着拼写一次这个单词。	STAGE_2_PRIMARY	动作与日常
+w365	use	/juːz/	v.	使用	Use new words in short sentences.	用新单词造短句。	STAGE_2_PRIMARY	动作与日常
+w366	wear	/wer/	v.	穿；戴	The prince wears a shiny crown.	王子戴着闪亮的王冠。	STAGE_2_PRIMARY	动作与日常
+w367	show	/ʃəʊ/	v.	展示	Show your parents the gold medal.	给父母看看你的金色勋章。	STAGE_2_PRIMARY	动作与日常
+w368	ask	/æsk/	v.	问；请求	Never be shy to ask questions.	千万别害羞提问。	STAGE_2_PRIMARY	动作与日常
+w369	answer	/ˈænsər/	v.	回答	Tap the right answer card!	点击正确的答案卡片！	STAGE_2_PRIMARY	动作与日常
+w370	in	/ɪn/	prep.	在……里面	The pen is in the pencil case.	钢笔在铅笔盒里。	STAGE_2_PRIMARY	方位与副词
+w371	on	/ɑːn/	prep.	在……上面	The book lies on the wooden desk.	书放在木桌上。	STAGE_2_PRIMARY	方位与副词
+w372	under	/ˈʌndər/	prep.	在……下面	The cat sleeps under the chair.	小猫睡在椅子下面。	STAGE_2_PRIMARY	方位与副词
+w373	near	/nɪr/	prep.	在……附近	Our school is near a quiet park.	我们学校在一个安静的公园附近。	STAGE_2_PRIMARY	方位与副词
+w374	behind	/bɪˈhaɪnd/	prep.	在……后面	The sun hides behind a cloud.	太阳躲在云朵后面。	STAGE_2_PRIMARY	方位与副词
+w375	between	/bɪˈtwiːn/	prep.	在……之间	Sit between your two friends.	坐在你两个朋友中间。	STAGE_2_PRIMARY	方位与副词
+w376	front	/frʌnt/	n.	前面	Stand in front of the mirror.	站在镜子前面。	STAGE_2_PRIMARY	方位与副词
+w377	left	/left/	adj.	左边的	Turn left at the library corner.	在图书馆拐角向左转。	STAGE_2_PRIMARY	方位与副词
+w378	right	/raɪt/	adj.	右边的；正确的	That is the right pronunciation!	这就是正确的发音！	STAGE_2_PRIMARY	方位与副词
+w379	up	/ʌp/	adv.	向上	Look up at the twinkling stars.	抬头看闪烁的星星。	STAGE_2_PRIMARY	方位与副词
+w380	down	/daʊn/	adv.	向下	Sit down and open the storybook.	坐下来打开故事书。	STAGE_2_PRIMARY	方位与日常
+w381	here	/hɪr/	adv.	这里	Come here and listen closely.	到这里来仔细听。	STAGE_2_PRIMARY	方位与副词
+w382	there	/ðer/	adv.	那里	Over there stands the royal tower.	那边矗立着皇家高塔。	STAGE_2_PRIMARY	方位与副词
+w383	inside	/ˌɪnˈsaɪd/	adv.	在里面	What treasures are inside the chest?	宝箱里面有什么宝贝？	STAGE_2_PRIMARY	方位与副词
+w384	outside	/ˌaʊtˈsaɪd/	adv.	在外面	Go outside and enjoy the sunshine.	去外面享受阳光吧。	STAGE_2_PRIMARY	方位与副词
+w385	always	/ˈɔːlweɪz/	adv.	总是	Always keep your curiosity alive.	永远保持你的好奇心。	STAGE_2_PRIMARY	方位与副词
+w386	often	/ˈɔːfn/	adv.	经常	We often review our mistake list.	我们经常复习错题本。	STAGE_2_PRIMARY	方位与副词
+w387	sometimes	/ˈsʌmtaɪmz/	adv.	有时	Sometimes we learn with slow audio.	有时我们用慢速音频学习。	STAGE_2_PRIMARY	方位与副词
+w388	never	/ˈnevər/	adv.	从不	Never give up when learning!	学习时绝不放弃！	STAGE_2_PRIMARY	方位与副词
+w389	very	/ˈveri/	adv.	非常	You are doing very well today!	你今天做得非常棒！	STAGE_2_PRIMARY	方位与副词
+w390	too	/tuː/	adv.	也；太	I love reading English too.	我也喜欢读英语。	STAGE_2_PRIMARY	方位与副词
+w391	also	/ˈɔːlsəʊ/	adv.	也；同样	She also won the seven-day badge.	她也赢得了七天勋章。	STAGE_2_PRIMARY	方位与副词
+w392	again	/əˈɡen/	adv.	再一次	Tap to listen to the word again.	点击再听一遍这个单词。	STAGE_2_PRIMARY	方位与副词
+w393	soon	/suːn/	adv.	很快	You will master all words soon!	你很快就会掌握所有单词！	STAGE_2_PRIMARY	方位与副词
+w394	early	/ˈɜːrli/	adv.	早地	Early birds catch the morning light.	早起的鸟儿迎着晨光。	STAGE_2_PRIMARY	方位与副词
+w395	glad	/ɡlæd/	adj.	高兴的	I am glad to see you back!	很高兴看到你回来学习！	STAGE_2_PRIMARY	情绪与感受
+w396	angry	/ˈæŋɡri/	adj.	生气的	Take a deep breath when angry.	生气时深呼吸一下。	STAGE_2_PRIMARY	情绪与感受
+w397	afraid	/əˈfreɪd/	adj.	害怕的	Do not be afraid of mistakes.	不要害怕犯错。	STAGE_2_PRIMARY	情绪与感受
+w398	tired	/ˈtaɪərd/	adj.	疲倦的	Rest well when you feel tired.	累了就好好休息。	STAGE_2_PRIMARY	情绪与感受
+w399	hungry	/ˈhʌŋɡri/	adj.	饥饿的	A hungry puppy runs to its bowl.	饥饿的小狗跑向食盆。	STAGE_2_PRIMARY	情绪与感受
+w400	thirsty	/ˈθɜːrsti/	adj.	口渴的	Drink cool water when thirsty.	口渴时喝点凉白开。	STAGE_2_PRIMARY	情绪与感受
+w401	sick	/sɪk/	adj.	生病的	Rest in bed if you feel sick.	如果生病了就在床上休息。	STAGE_2_PRIMARY	情绪与感受
+w402	healthy	/ˈhelθi/	adj.	健康的	Fresh fruit keeps us healthy.	新鲜水果让我们保持健康。	STAGE_2_PRIMARY	情绪与感受
+w403	strong	/strɔːŋ/	adj.	强壮的	Practice builds a strong memory.	练习能打造强大的记忆力。	STAGE_2_PRIMARY	情绪与感受
+w404	weak	/wiːk/	adj.	虚弱的	A small plant looks weak at first.	小树苗起初看起来很弱小。	STAGE_2_PRIMARY	情绪与感受
+w405	brave	/breɪv/	adj.	勇敢的	Be a brave knight of English words!	做英语单词的勇敢骑士吧！	STAGE_2_PRIMARY	情绪与感受
+w406	kind	/kaɪnd/	adj.	善良的	Kind words warm everyone's heart.	善良的话语温暖每个人的心。	STAGE_2_PRIMARY	情绪与感受
+w407	polite	/pəˈlaɪt/	adj.	有礼貌的	Say thank you to be polite.	说谢谢是有礼貌的表现。	STAGE_2_PRIMARY	情绪与感受
+w408	funny	/ˈfʌni/	adj.	有趣的；滑稽的	That funny monkey made us laugh.	那只滑稽的猴子逗笑了我们。	STAGE_2_PRIMARY	情绪与感受
+w409	smart	/smɑːrt/	adj.	聪明的	Smart learners review mistakes.	聪明的学习者会复习错题。	STAGE_2_PRIMARY	情绪与感受
+w410	clever	/ˈklevər/	adj.	灵巧的；聪颖的	What a clever way to spell it!	多么聪明的拼写方法！	STAGE_2_PRIMARY	情绪与感受
+w411	shy	/ʃaɪ/	adj.	害羞的	Do not be shy to speak aloud.	别害羞，大声说出来。	STAGE_2_PRIMARY	情绪与感受
+w412	proud	/praʊd/	adj.	自豪的	We are proud of your progress!	我们为你的进步感到自豪！	STAGE_2_PRIMARY	情绪与感受
+w413	sorry	/ˈsɑːri/	adj.	抱歉的	Say sorry when you bump someone.	撞到别人时要说对不起。	STAGE_2_PRIMARY	情绪与感受
+w414	busy	/ˈbɪzi/	adj.	忙碌的	Even on busy days, learn five words.	即使在忙碌的日子也学五个词。	STAGE_2_PRIMARY	情绪与感受
+w415	free	/friː/	adj.	空闲的；自由的	Read a storybook in your free time.	在空闲时间读一本故事书。	STAGE_2_PRIMARY	情绪与感受
+w416	full	/fʊl/	adj.	满的；饱的	The bookshelf is full of adventures.	书架上摆满了冒险故事。	STAGE_2_PRIMARY	情绪与感受
+w417	empty	/ˈempti/	adj.	空的	Your mistake notebook is empty! Yay!	你的错题本空啦！太棒了！	STAGE_2_PRIMARY	情绪与感受
+w418	easy	/ˈiːzi/	adj.	容易的	These starter words are very easy.	这些启蒙单词非常简单。	STAGE_2_PRIMARY	情绪与感受
+w419	hard	/hɑːrd/	adj.	困难的；努力的	Practice turns hard words into easy ones.	练习让难词变简单。	STAGE_2_PRIMARY	情绪与感受
+w420	sweet	/swiːt/	adj.	甜美的	Have sweet dreams tonight, prince.	今晚做个美梦，小王子。	STAGE_2_PRIMARY	情绪与感受
+w421	spring	/sprɪŋ/	n.	春天	Flowers wake up in warm spring.	花朵在温暖的春天苏醒。	STAGE_3_UPPER	时间与季节
+w422	summer	/ˈsʌmər/	n.	夏天	We swim in the pool in summer.	我们夏天在泳池里游泳。	STAGE_3_UPPER	时间与季节
+w423	autumn	/ˈɔːtəm/	n.	秋天	Golden leaves dance in autumn.	金黄的树叶在秋天起舞。	STAGE_3_UPPER	时间与季节
+w424	winter	/ˈwɪntər/	n.	冬天	Snowflakes fall softly in winter.	雪花在冬天轻轻飘落。	STAGE_3_UPPER	时间与季节
+w425	Monday	/ˈmʌndeɪ/	n.	星期一	Start your week strong on Monday.	周一元气满满地开启新一周。	STAGE_3_UPPER	时间与季节
+w426	Tuesday	/ˈtuːzdeɪ/	n.	星期二	We have art class on Tuesday.	我们星期二有美术课。	STAGE_3_UPPER	时间与季节
+w427	Wednesday	/ˈwenzdeɪ/	n.	星期三	Wednesday is right in the midweek.	星期三正好在一周中间。	STAGE_3_UPPER	时间与季节
+w428	Thursday	/ˈθɜːrzdeɪ/	n.	星期四	Read fifteen words on Thursday!	星期四读十五个单词！	STAGE_3_UPPER	时间与季节
+w429	Friday	/ˈfraɪdeɪ/	n.	星期五	Our reading club meets on Friday.	我们的阅读俱乐部在周五聚会。	STAGE_3_UPPER	时间与季节
+w430	Saturday	/ˈsætərdeɪ/	n.	星期六	Visit the zoo on sunny Saturday.	阳光明媚的周六去逛动物园。	STAGE_3_UPPER	时间与季节
+w431	Sunday	/ˈsʌndeɪ/	n.	星期日	Review your week's words on Sunday.	周日复习本周的单词。	STAGE_3_UPPER	时间与季节
+w432	month	/mʌnθ/	n.	月份	Check the calendar for this month.	查看本月的打卡日历。	STAGE_3_UPPER	时间与季节
+w433	hour	/ˈaʊər/	n.	小时	Read for half an hour daily.	每天阅读半小时。	STAGE_3_UPPER	时间与季节
+w434	minute	/ˈmɪnɪt/	n.	分钟	Ten minutes a day builds a habit.	每天十分钟养成好习惯。	STAGE_3_UPPER	时间与季节
+w435	second	/ˈsekənd/	n.	秒；第二	Wait just one second, please.	请稍等一秒钟。	STAGE_3_UPPER	时间与季节
+w436	yesterday	/ˈjestərdeɪ/	n.	昨天	Did you check in yesterday?	你昨天打卡了吗？	STAGE_3_UPPER	时间与季节
+w437	tomorrow	/təˈmɔːrəʊ/	n.	明天	Tomorrow brings another fifteen words.	明天又会迎来新的十五个词。	STAGE_3_UPPER	时间与季节
+w438	tonight	/təˈnaɪt/	n.	今晚	Let us read a fable tonight.	今晚我们读一则寓言吧。	STAGE_3_UPPER	时间与季节
+w439	holiday	/ˈhɑːlədeɪ/	n.	假日；节日	We travel during summer holiday.	我们暑假去旅行。	STAGE_3_UPPER	时间与季节
+w440	birthday	/ˈbɜːrθdeɪ/	n.	生日	Sing a song on your birthday!	在你的生日唱首歌吧！	STAGE_3_UPPER	时间与季节
+w441	party	/ˈpɑːrti/	n.	派对；聚会	Invite friends to the celebration party.	邀请朋友来庆祝派对。	STAGE_3_UPPER	时间与季节
+w442	festival	/ˈfestɪvl/	n.	节日	Red lanterns glow at the festival.	节日里红灯笼高高挂起。	STAGE_3_UPPER	时间与季节
+w443	season	/ˈsiːzn/	n.	季节	Each season brings unique beauty.	每个季节都有独特的美。	STAGE_3_UPPER	时间与季节
+w444	past	/pæst/	n.	过去	Learn wisely from past mistakes.	从过去的错题中吸取经验。	STAGE_3_UPPER	时间与季节
+w445	future	/ˈfjuːtʃər/	n.	未来	Your bright future starts today!	你光明的未来从今天开始！	STAGE_3_UPPER	时间与季节
+w446	doctor	/ˈdɑːktər/	n.	医生	The kind doctor checks my health.	和蔼的医生检查我的健康。	STAGE_3_UPPER	职业与人物
+w447	nurse	/nɜːrs/	n.	护士	The nurse smiles warmly at patients.	护士向病人温暖地微笑。	STAGE_3_UPPER	职业与人物
+w448	driver	/ˈdraɪvər/	n.	司机	Thank the bus driver politely.	礼貌地感谢公交车司机。	STAGE_3_UPPER	职业与人物
+w449	farmer	/ˈfɑːrmər/	n.	农民	The farmer harvests golden wheat.	农民收获金黄的麦子。	STAGE_3_UPPER	职业与人物
+w450	worker	/ˈwɜːrkər/	n.	工人	Every worker deserves respect.	每一位劳动者都值得尊重。	STAGE_3_UPPER	职业与人物
+w451	chef	/ʃef/	n.	厨师	The royal chef bakes apple pies.	皇家厨师烤苹果派。	STAGE_3_UPPER	职业与人物
+w452	singer	/ˈsɪŋər/	n.	歌手	The singer has a clear voice.	这位歌手嗓音清亮。	STAGE_3_UPPER	职业与人物
+w453	dancer	/ˈdænsər/	n.	舞者	The graceful dancer leaps high.	优雅的舞者高高跃起。	STAGE_3_UPPER	职业与人物
+w454	player	/ˈpleɪər/	n.	选手；运动员	Every team player tries hard.	每位队员都全力以赴。	STAGE_3_UPPER	职业与人物
+w455	writer	/ˈraɪtər/	n.	作家	A great writer paints with words.	伟大的作家用文字作画。	STAGE_3_UPPER	职业与人物
+w456	artist	/ˈɑːrtɪst/	n.	画家；艺术家	The artist mixes blue and gold.	画家调和蓝色与金色。	STAGE_3_UPPER	职业与人物
+w457	pilot	/ˈpaɪlət/	n.	飞行员	The pilot flies safely over seas.	飞行员安全飞越大海。	STAGE_3_UPPER	职业与人物
+w458	police	/pəˈliːs/	n.	警察	Police officers keep our town safe.	警察保护我们小镇的安全。	STAGE_3_UPPER	职业与人物
+w459	officer	/ˈɔːfɪsər/	n.	官员；警官	Ask a station officer for directions.	向车站工作人员问路。	STAGE_3_UPPER	职业与人物
+w460	soldier	/ˈsəʊldʒər/	n.	士兵	Toy soldiers guard the wooden gate.	玩具士兵守卫着木门。	STAGE_3_UPPER	职业与人物
+w461	captain	/ˈkæptɪn/	n.	船长；队长	The captain steers the wooden ship.	船长驾驶着木船。	STAGE_3_UPPER	职业与人物
+w462	neighbor	/ˈneɪbər/	n.	邻居	Share sweet peaches with a neighbor.	与邻居分享甜桃子。	STAGE_3_UPPER	职业与人物
+w463	guest	/ɡest/	n.	客人	Welcome every guest to the palace.	欢迎每位客人来到宫殿。	STAGE_3_UPPER	职业与人物
+w464	team	/tiːm/	n.	团队	A united team wins together.	团结的团队共同获胜。	STAGE_3_UPPER	职业与人物
+w465	member	/ˈmembər/	n.	成员	You are a star member of our club!	你是我们俱乐部的明星成员！	STAGE_3_UPPER	职业与人物
+w466	world	/wɜːrld/	n.	世界	Books open a window to the world.	书本打开了一扇通往世界的窗。	STAGE_3_UPPER	自然与太空
+w467	nature	/ˈneɪtʃər/	n.	大自然	Love and protect wild nature.	热爱并保护大自然。	STAGE_3_UPPER	自然与太空
+w468	forest	/ˈfɔːrɪst/	n.	森林	Sunlight filters through the forest.	阳光穿透森林洒下来。	STAGE_3_UPPER	自然与太空
+w469	wood	/wʊd/	n.	木头；树林	The desk is made of smooth wood.	这张书桌是光滑的木头做的。	STAGE_3_UPPER	自然与太空
+w470	field	/fiːld/	n.	田野；领域	Butterflies flutter over the field.	蝴蝶在田野上翩翩起舞。	STAGE_3_UPPER	自然与太空
+w471	island	/ˈaɪlənd/	n.	岛屿	Palm trees grow on the island.	棕榈树长在岛屿上。	STAGE_3_UPPER	自然与太空
+w472	desert	/ˈdezərt/	n.	沙漠	Camels walk across the dry desert.	骆驼穿过干燥的沙漠。	STAGE_3_UPPER	自然与太空
+w473	beach	/biːtʃ/	n.	海滩	Pick up pretty shells on the beach.	在海滩上捡漂亮的贝壳。	STAGE_3_UPPER	自然与太空
+w474	wave	/weɪv/	n.	海浪；挥手	Gentle waves kiss the golden sand.	温柔的海浪轻吻金色沙滩。	STAGE_3_UPPER	自然与太空
+w475	stone	/stəʊn/	n.	石头	Skip a flat stone across the pond.	在水面上打水漂。	STAGE_3_UPPER	自然与太空
+w476	soil	/sɔɪl/	n.	土壤	Rich soil helps seeds sprout fast.	肥沃的土壤帮助种子快速发芽。	STAGE_3_UPPER	自然与太空
+w477	seed	/siːd/	n.	种子	Every word is a tiny seed of wisdom.	每个单词都是一颗智慧的种子。	STAGE_3_UPPER	自然与太空
+w478	root	/ruːt/	n.	树根；根源	Deep roots keep the oak strong.	深根让橡树无比坚固。	STAGE_3_UPPER	自然与太空
+w479	branch	/bræntʃ/	n.	树枝	Two robins perch on a branch.	两只知更鸟停在树枝上。	STAGE_3_UPPER	自然与太空
+w480	plant	/plænt/	n.	植物；种植	Water the green plant every morning.	每天早上给绿植浇水。	STAGE_3_UPPER	自然与太空
+w481	planet	/ˈplænɪt/	n.	行星	Eight planets orbit around the sun.	八大行星绕着太阳运行。	STAGE_3_UPPER	自然与太空
+w482	space	/speɪs/	n.	太空；空间	Astronauts explore outer space.	宇航员探索外太空。	STAGE_3_UPPER	自然与太空
+w483	shadow	/ˈʃædəʊ/	n.	影子	My shadow grows longer at sunset.	日落时我的影子变长了。	STAGE_3_UPPER	自然与太空
+w484	smoke	/sməʊk/	n.	烟	White smoke curls from the chimney.	白烟从烟囱袅袅升起。	STAGE_3_UPPER	自然与太空
+w485	steam	/stiːm/	n.	蒸汽	Warm steam rises from the soup.	热汤冒出温暖的蒸汽。	STAGE_3_UPPER	自然与太空
+w486	frost	/frɔːst/	n.	霜	Silver frost sparkles on the grass.	银白色的霜在草地上闪耀。	STAGE_3_UPPER	自然与太空
+w487	thunder	/ˈθʌndər/	n.	雷声	Loud thunder rumbles in summer.	夏天轰隆隆地响起雷声。	STAGE_3_UPPER	自然与太空
+w488	lightning	/ˈlaɪtnɪŋ/	n.	闪电	Bright lightning flashes in dark clouds.	明亮的闪电在乌云中闪烁。	STAGE_3_UPPER	自然与太空
+w489	flood	/flʌd/	n.	洪水	Heavy rain can cause a river flood.	暴雨可能会引发河水泛滥。	STAGE_3_UPPER	自然与太空
+w490	valley	/ˈvæli/	n.	山谷	A peaceful stream runs in the valley.	一条平静的小溪流过山谷。	STAGE_3_UPPER	自然与太空
+w491	phone	/fəʊn/	n.	电话；手机	Use the phone to practice words.	用手机练习单词吧。	STAGE_3_UPPER	科技与工具
+w492	computer	/kəmˈpjuːtər/	n.	计算机；电脑	Learn coding on the computer.	在电脑上学习编程。	STAGE_3_UPPER	科技与工具
+w493	screen	/skriːn/	n.	屏幕	Rest your eyes away from the screen.	离开屏幕让眼睛休息一下。	STAGE_3_UPPER	科技与工具
+w494	camera	/ˈkæmrə/	n.	照相机	Smile brightly for the camera!	对着镜头灿烂微笑！	STAGE_3_UPPER	科技与工具
+w495	radio	/ˈreɪdiəʊ/	n.	收音机	Listen to English news on the radio.	在收音机里听英语新闻。	STAGE_3_UPPER	科技与工具
+w496	television	/ˈtelɪvɪʒn/	n.	电视	Watch cartoons on television.	在电视上看动画片。	STAGE_3_UPPER	科技与工具
+w497	internet	/ˈɪntərnet/	n.	互联网	The internet connects learners worldwide.	互联网连接着全世界的学习者。	STAGE_3_UPPER	科技与工具
+w498	email	/ˈiːmeɪl/	n.	电子邮件	Send a thank-you email to your teacher.	给老师发一封感谢邮件。	STAGE_3_UPPER	科技与工具
+w499	video	/ˈvɪdiəʊ/	n.	视频	Watch a short science video.	看一个简短的科学视频。	STAGE_3_UPPER	科技与工具
+w500	photo	/ˈfəʊtəʊ/	n.	照片	Take a photo of the rainbow!	给彩虹拍一张照片吧！	STAGE_3_UPPER	科技与工具
+w501	picture	/ˈpɪktʃər/	n.	图画	Color the castle picture gold.	把城堡图画涂成金色。	STAGE_3_UPPER	科技与工具
+w502	machine	/məˈʃiːn/	n.	机器	This clever machine washes clothes.	这台聪明的机器能洗衣服。	STAGE_3_UPPER	科技与工具
+w503	robot	/ˈrəʊbɑːt/	n.	机器人	A friendly robot speaks English.	一个友好的机器人会说英语。	STAGE_3_UPPER	科技与工具
+w504	wheel	/wiːl/	n.	轮子	A bicycle has two round wheels.	自行车有两个圆轮子。	STAGE_3_UPPER	科技与工具
+w505	engine	/ˈendʒɪn/	n.	引擎；发动机	The train engine pulls ten cars.	火车头拉动十节车厢。	STAGE_3_UPPER	科技与工具
+w506	bell	/bel/	n.	铃铛；钟	The school bell rings at eight.	学校铃声在八点响起。	STAGE_3_UPPER	科技与工具
+w507	tool	/tuːl/	n.	工具	This app is a great learning tool.	这款应用是个很棒的学习工具。	STAGE_3_UPPER	科技与工具
+w508	hammer	/ˈhæmər/	n.	锤子	Dad uses a hammer to build a shelf.	爸爸用锤子做书架。	STAGE_3_UPPER	科技与工具
+w509	nail	/neɪl/	n.	钉子；指甲	Tap the iron nail straight in.	把铁钉笔直敲进去。	STAGE_3_UPPER	科技与工具
+w510	rope	/rəʊp/	n.	绳子	Jump the rope twenty times!	跳绳二十次！	STAGE_3_UPPER	科技与工具
+w511	stick	/stɪk/	n.	树枝；坚持	Stick to your daily reading plan!	坚持你的每日阅读计划！	STAGE_3_UPPER	科技与工具
+w512	pipe	/paɪp/	n.	管道	Clean water flows through the pipe.	干净的水流过管道。	STAGE_3_UPPER	科技与工具
+w513	wire	/ˈwaɪər/	n.	电线；金属丝	Do not touch broken power wires.	不要触碰破损的电线。	STAGE_3_UPPER	科技与工具
+w514	battery	/ˈbætəri/	n.	电池	Charge the battery before class.	上课前充好电。	STAGE_3_UPPER	科技与工具
+w515	signal	/ˈsɪɡnəl/	n.	信号	Green traffic signal means go.	绿灯信号表示通行。	STAGE_3_UPPER	科技与工具
+w516	game	/ɡeɪm/	n.	游戏；比赛	This spelling game is super fun!	这个拼写游戏超级有趣！	STAGE_3_UPPER	运动与爱好
+w517	ball	/bɔːl/	n.	球	Catch the bouncing orange ball!	接住弹起的橙色皮球！	STAGE_3_UPPER	运动与爱好
+w518	football	/ˈfʊtbɔːl/	n.	足球	We play football on the grass.	我们在草地上踢足球。	STAGE_3_UPPER	运动与爱好
+w519	basketball	/ˈbæskɪtbɔːl/	n.	篮球	Pass the basketball to your teammate.	把篮球传给队友。	STAGE_3_UPPER	运动与爱好
+w520	tennis	/ˈtenɪs/	n.	网球	Hit the tennis ball over the net.	把网球打过球网。	STAGE_3_UPPER	运动与爱好
+w521	swim	/swɪm/	v.	游泳	Learn to swim safely in summer.	夏天安全地学习游泳。	STAGE_3_UPPER	运动与爱好
+w522	skate	/skeɪt/	v.	滑冰	They skate gracefully on ice.	他们在冰上优雅地滑冰。	STAGE_3_UPPER	运动与爱好
+w523	ski	/skiː/	v.	滑雪	Ski down the gentle snowy hill.	沿着缓坡雪山滑雪而下。	STAGE_3_UPPER	运动与爱好
+w524	climb	/klaɪm/	v.	攀登	Climb higher on your word journey!	在单词之旅上攀登得更高！	STAGE_3_UPPER	运动与爱好
+w525	camp	/kæmp/	v.	露营	We camp under the starry sky.	我们在星空下露营。	STAGE_3_UPPER	运动与爱好
+w526	hike	/haɪk/	v.	徒步旅行	Hike along the forest trail.	沿着森林小径徒步。	STAGE_3_UPPER	运动与爱好
+w527	race	/reɪs/	n.	赛跑；竞赛	Win the friendly spelling race!	赢得这场友好的拼写比赛！	STAGE_3_UPPER	运动与爱好
+w528	win	/wɪn/	v.	赢得	Win your crown badge today!	今天赢取你的王冠勋章吧！	STAGE_3_UPPER	运动与爱好
+w529	score	/skɔːr/	n.	分数；得分	You got a full score on the quiz!	你在测验中得了满分！	STAGE_3_UPPER	运动与爱好
+w530	prize	/praɪz/	n.	奖品	Every effort brings its own prize.	每一份努力都会带来奖赏。	STAGE_3_UPPER	运动与爱好
+w531	medal	/ˈmedl/	n.	勋章；奖牌	Unlock all eight prince medals!	解锁全部八枚王子勋章！	STAGE_3_UPPER	运动与爱好
+w532	gift	/ɡɪft/	n.	礼物；天赋	Reading is a lifelong gift.	阅读是一份终身的礼物。	STAGE_3_UPPER	运动与爱好
+w533	toy	/tɔɪ/	n.	玩具	Share your toys with younger kids.	和弟弟妹妹分享玩具。	STAGE_3_UPPER	运动与爱好
+w534	kite	/kaɪt/	n.	风筝	A dragon kite soars in the wind.	一条龙风筝在风中翱翔。	STAGE_3_UPPER	运动与爱好
+w535	piano	/piˈænəʊ/	n.	钢琴	Practice the piano for twenty minutes.	练二十分钟钢琴。	STAGE_3_UPPER	运动与爱好
+w536	guitar	/ɡɪˈtɑːr/	n.	吉他	Strum a cheerful tune on guitar.	用吉他弹奏欢快的曲调。	STAGE_3_UPPER	运动与爱好
+w537	drum	/drʌm/	n.	鼓	Beat the drum to the rhythm!	跟着节奏敲鼓！	STAGE_3_UPPER	运动与爱好
+w538	paint	/peɪnt/	v.	涂画；颜料	Paint the sky royal blue.	把天空涂成皇家蓝。	STAGE_3_UPPER	运动与爱好
+w539	chess	/tʃes/	n.	国际象棋	Play a game of chess with Grandpa.	和爷爷下一盘国际象棋。	STAGE_3_UPPER	运动与爱好
+w540	magic	/ˈmædʒɪk/	n.	魔法	Words hold wonderful magic!	单词蕴含着奇妙的魔法！	STAGE_3_UPPER	运动与爱好
+w541	agree	/əˈɡriː/	v.	同意	I agree with your clever idea.	我同意你这个聪明的想法。	STAGE_3_UPPER	进阶动词
+w542	allow	/əˈlaʊ/	v.	允许	Allow yourself time to learn.	给自己留出学习的时间。	STAGE_3_UPPER	进阶动词
+w543	arrive	/əˈraɪv/	v.	到达	Arrive at school ten minutes early.	提前十分钟到达学校。	STAGE_3_UPPER	进阶动词
+w544	become	/bɪˈkʌm/	v.	成为；变成	Become a master of 850 words!	成为 850 个基础词大师！	STAGE_3_UPPER	进阶动词
+w545	begin	/bɪˈɡɪn/	v.	开始	Begin your journey with one word.	从一个单词开启你的旅程。	STAGE_3_UPPER	进阶动词
+w546	believe	/bɪˈliːv/	v.	相信	Believe in yourself every day!	每天都要相信自己！	STAGE_3_UPPER	进阶动词
+w547	borrow	/ˈbɑːrəʊ/	v.	借入	Borrow two storybooks from the library.	从图书馆借两本故事书。	STAGE_3_UPPER	进阶动词
+w548	build	/bɪld/	v.	建造	Build confidence word by word.	一词一词地建立自信。	STAGE_3_UPPER	进阶动词
+w549	call	/kɔːl/	v.	呼叫；称作	Call this stage the Royal Tower.	把这一关称作皇家高塔。	STAGE_3_UPPER	进阶动词
+w550	care	/ker/	v.	关心；在乎	Care for books like good friends.	像爱护好朋友一样爱护书本。	STAGE_3_UPPER	进阶动词
+w551	catch	/kætʃ/	v.	抓住；赶上	Catch every detail in the audio.	捕捉音频里的每一个细节。	STAGE_3_UPPER	进阶动词
+w552	change	/tʃeɪndʒ/	v.	改变	Change your daily goal anytime.	随时修改你的每日学习目标。	STAGE_3_UPPER	进阶动词
+w553	check	/tʃek/	v.	检查；打卡	Check your spelling carefully!	仔细检查你的拼写！	STAGE_3_UPPER	进阶动词
+w554	choose	/tʃuːz/	v.	选择	Choose the correct Chinese meaning.	选择正确的中文意思。	STAGE_3_UPPER	进阶动词
+w555	collect	/kəˈlekt/	v.	收集	Collect shiny medals on your wall.	在勋章墙上收集闪亮勋章。	STAGE_3_UPPER	进阶动词
+w556	compare	/kəmˈper/	v.	比较	Compare similar English words.	比较相似的英语单词。	STAGE_3_UPPER	进阶动词
+w557	copy	/ˈkɑːpi/	v.	抄写；复制	Copy tricky words three times.	把难词抄写三遍。	STAGE_3_UPPER	进阶动词
+w558	count	/kaʊnt/	v.	数数；计算	Every single word you learn counts!	你学过的每一个单词都很重要！	STAGE_3_UPPER	进阶动词
+w559	cover	/ˈkʌvər/	v.	覆盖；封面	Cover fifteen words per session.	每次学习覆盖十五个单词。	STAGE_3_UPPER	进阶动词
+w560	cross	/krɔːs/	v.	穿过	Cross the bridge to stage three!	走过小桥进入第三阶段！	STAGE_3_UPPER	进阶动词
+w561	cry	/kraɪ/	v.	哭；喊叫	Do not cry; try it again!	别哭，再试一次！	STAGE_3_UPPER	进阶动词
+w562	decide	/dɪˈsaɪd/	v.	决定	Decide when to study every day.	决定每天什么时候学习。	STAGE_3_UPPER	进阶动词
+w563	describe	/dɪˈskraɪb/	v.	描述	Describe your room in English.	用英语描述你的房间。	STAGE_3_UPPER	进阶动词
+w564	design	/dɪˈzaɪn/	v.	设计	Design a crown for the prince.	为王子设计一顶王冠。	STAGE_3_UPPER	进阶动词
+w565	die	/daɪ/	v.	死亡；凋谢	Old leaves die to feed new buds.	落叶凋零以滋养新芽。	STAGE_3_UPPER	进阶动词
+w566	discover	/dɪˈskʌvər/	v.	发现	Discover new stories in English!	在英语中发现新故事！	STAGE_3_UPPER	进阶动词
+w567	dream	/driːm/	v.	梦想；做梦	Dream big and study steadily.	怀抱大梦想，踏实去学习。	STAGE_3_UPPER	进阶动词
+w568	drop	/drɑːp/	v.	掉落；滴	A drop of rain fell on the leaf.	一滴雨落在了树叶上。	STAGE_3_UPPER	进阶动词
+w569	enjoy	/ɪnˈdʒɔɪ/	v.	享受；喜欢	Enjoy reading every single card!	享受阅读每一张卡片！	STAGE_3_UPPER	进阶动词
+w570	enter	/ˈentər/	v.	进入；输入	Enter the missing letters here.	在这里输入缺少的字母。	STAGE_3_UPPER	进阶动词
+w571	explain	/ɪkˈspleɪn/	v.	解释	Explain the rule in plain words.	用通俗的话解释规则。	STAGE_3_UPPER	进阶动词
+w572	fall	/fɔːl/	v.	落下；秋天	Leaves fall gently onto the path.	树叶轻轻落在小路上。	STAGE_3_UPPER	进阶动词
+w573	feel	/fiːl/	v.	感觉	Feel proud of every streak day!	为每一天的连胜感到自豪！	STAGE_3_UPPER	进阶动词
+w574	fill	/fɪl/	v.	填满	Fill in the blank letter tiles!	填上空缺的字母块！	STAGE_3_UPPER	进阶动词
+w575	fly	/flaɪ/	v.	飞；放飞	Eagles fly high over the hills.	雄鹰在山丘上高飞。	STAGE_3_UPPER	进阶动词
+w576	follow	/ˈfɑːləʊ/	v.	跟随	Follow the prince to learn English.	跟着王子学英语。	STAGE_3_UPPER	进阶动词
+w577	forget	/fərˈɡet/	v.	忘记	Review often so you never forget.	经常复习就不会忘记。	STAGE_3_UPPER	进阶动词
+w578	grow	/ɡrəʊ/	v.	成长；种植	Watch your vocabulary grow daily!	看你的词汇量天天增长！	STAGE_3_UPPER	进阶动词
+w579	guess	/ɡes/	v.	猜	Can you guess the mystery word?	你能猜出这个神秘单词吗？	STAGE_3_UPPER	进阶动词
+w580	happen	/ˈhæpən/	v.	发生	Good things happen when you try.	只要尝试，好事就会发生。	STAGE_3_UPPER	进阶动词
+w581	hate	/heɪt/	v.	讨厌	Never hate tests—treat them as games!	别讨厌测验，把它们当成游戏！	STAGE_3_UPPER	进阶动词
+w582	hope	/həʊp/	v.	希望	I hope you unlock every badge!	希望你能解锁每一枚勋章！	STAGE_3_UPPER	进阶动词
+w583	hurry	/ˈhɜːri/	v.	匆忙；快点	No need to hurry; read slowly.	不用着急，慢慢读。	STAGE_3_UPPER	进阶动词
+w584	improve	/ɪmˈpruːv/	v.	提高；改善	Your pronunciation improves fast!	你的发音进步得真快！	STAGE_3_UPPER	进阶动词
+w585	invite	/ɪnˈvaɪt/	v.	邀请	Invite your friends to read together.	邀请朋友们一起阅读。	STAGE_3_UPPER	进阶动词
+w586	join	/dʒɔɪn/	v.	加入	Join today's fifteen-word quest!	加入今天的十五词探索之旅！	STAGE_3_UPPER	进阶动词
+w587	laugh	/læf/	v.	大笑	A funny joke makes everyone laugh.	有趣的笑话让大家开怀大笑。	STAGE_3_UPPER	进阶动词
+w588	leave	/liːv/	v.	离开；留下	Do not leave mistakes unreviewed.	不要让错题积压不复习。	STAGE_3_UPPER	进阶动词
+w589	lend	/lend/	v.	借出	Lend a spare pen to your classmate.	借一支备用钢笔给同学。	STAGE_3_UPPER	进阶动词
+w590	lift	/lɪft/	v.	举起	The prince lifts the golden trophy.	王子高高举起金色奖杯。	STAGE_3_UPPER	进阶动词
+w591	able	/ˈeɪbl/	adj.	能够的	You are able to read full stories!	你已经能读懂完整故事了！	STAGE_3_UPPER	进阶形容词
+w592	careful	/ˈkerfl/	adj.	细心的	Be careful with double letters.	注意双写字母的拼写。	STAGE_3_UPPER	进阶形容词
+w593	cheap	/tʃiːp/	adj.	便宜的	Paperbacks are light and cheap.	平装书既轻便又实惠。	STAGE_3_UPPER	进阶形容词
+w594	clear	/klɪr/	adj.	清晰的；晴朗的	Her English voice is very clear.	她的英语发音非常清晰。	STAGE_3_UPPER	进阶形容词
+w595	dark	/dɑːrk/	adj.	黑暗的	Stars shine brightest in the dark.	星星在黑夜里最闪耀。	STAGE_3_UPPER	进阶形容词
+w596	deep	/diːp/	adj.	深的	Take a deep breath and focus.	深呼吸并集中注意力。	STAGE_3_UPPER	进阶形容词
+w597	different	/ˈdɪfrənt/	adj.	不同的	Every word has a different sound.	每个单词都有不同的发音。	STAGE_3_UPPER	进阶形容词
+w598	dirty	/ˈdɜːrti/	adj.	脏的	Wash dirty boots after the hike.	徒步后把脏靴子洗干净。	STAGE_3_UPPER	进阶形容词
+w599	dry	/draɪ/	adj.	干燥的	Keep your storybook dry in rain.	下雨时别弄湿故事书。	STAGE_3_UPPER	进阶形容词
+w600	wet	/wet/	adj.	湿的	The grass is wet with morning dew.	清晨的露水打湿了草地。	STAGE_3_UPPER	进阶形容词
+w601	expensive	/ɪkˈspensɪv/	adj.	昂贵的	Wisdom is more valuable than expensive gems.	智慧比昂贵的宝石更珍贵。	STAGE_3_UPPER	进阶形容词
+w602	famous	/ˈfeɪməs/	adj.	著名的	Aesop wrote many famous fables.	伊索写了许多著名的寓言。	STAGE_3_UPPER	进阶形容词
+w603	favorite	/ˈfeɪvərɪt/	adj.	最喜欢的	Which English word is your favorite?	你最喜欢哪个英语单词？	STAGE_3_UPPER	进阶形容词
+w604	fresh	/freʃ/	adj.	新鲜的	Start each morning with fresh energy.	每天清晨都带着满满活力开始。	STAGE_3_UPPER	进阶形容词
+w605	heavy	/ˈhevi/	adj.	重的	My backpack is heavy with books!	我的书包里装满了书，沉甸甸的！	STAGE_3_UPPER	进阶形容词
+w606	high	/haɪ/	adj.	高的	Aim high like a soaring bird!	像翱翔的飞鸟一样志存高远！	STAGE_3_UPPER	进阶形容词
+w607	low	/ləʊ/	adj.	低的	Speak clearly, not in a low whisper.	大声清晰地说，别小声嘀咕。	STAGE_3_UPPER	进阶形容词
+w608	important	/ɪmˈpɔːrtnt/	adj.	重要的	Reviewing mistakes is super important.	复习错题超级重要。	STAGE_3_UPPER	进阶形容词
+w609	interesting	/ˈɪntrəstɪŋ/	adj.	有趣的	What an interesting fairy tale!	多么有趣的童话故事啊！	STAGE_3_UPPER	进阶形容词
+w610	large	/lɑːrdʒ/	adj.	庞大的	A large library awaits your visit.	一座大图书馆正等待你的光临。	STAGE_3_UPPER	进阶形容词
+w611	late	/leɪt/	adj.	迟到的；晚的	It is never too late to start!	什么时候开始都不算晚！	STAGE_3_UPPER	进阶形容词
+w612	loud	/laʊd/	adj.	大声的	Read aloud in a clear, loud voice.	用清晰响亮的声音朗读。	STAGE_3_UPPER	进阶形容词
+w613	quiet	/ˈkwaɪət/	adj.	安静的	Find a quiet corner for study.	找一个安静的角落学习。	STAGE_3_UPPER	进阶形容词
+w614	ready	/ˈredi/	adj.	准备好的	Are you ready for today's quiz?	准备好迎接今天的测验了吗？	STAGE_3_UPPER	进阶形容词
+w615	rich	/rɪtʃ/	adj.	富有的；丰富的	Reading makes your mind rich.	阅读让你的头脑丰富多彩。	STAGE_3_UPPER	进阶形容词
+w616	poor	/pʊr/	adj.	贫穷的；差的	Help poor learners catch up happily.	帮助基础薄弱的同学快乐赶上。	STAGE_3_UPPER	进阶形容词
+w617	safe	/seɪf/	adj.	安全的	Your progress stays safe in cloud.	你的进度安全保存在云端。	STAGE_3_UPPER	进阶形容词
+w618	dangerous	/ˈdeɪndʒərəs/	adj.	危险的	Stay away from dangerous cliffs.	远离危险的悬崖。	STAGE_3_UPPER	进阶形容词
+w619	same	/seɪm/	adj.	相同的	Practice at the same time daily.	每天在相同的时间练习。	STAGE_3_UPPER	进阶形容词
+w620	true	/truː/	adj.	真实的	True confidence comes from practice.	真正的自信来自练习。	STAGE_3_UPPER	进阶形容词
+w621	false	/fɔːls/	adj.	错误的；假的	Tell true statements from false ones.	区分正确的和错误的说法。	STAGE_3_UPPER	进阶形容词
+w622	lucky	/ˈlʌki/	adj.	幸运的	A four-leaf clover is a lucky sign.	四叶草是幸运的象征。	STAGE_3_UPPER	进阶形容词
+w623	wide	/waɪd/	adj.	宽阔的	Open the storybook wide!	把故事书大大的翻开！	STAGE_3_UPPER	进阶形容词
+w624	narrow	/ˈnærəʊ/	adj.	狭窄的	A narrow trail leads to the tower.	一条窄路通向高塔。	STAGE_3_UPPER	进阶形容词
+w625	soft	/sɔːft/	adj.	柔软的	A soft breeze cools the summer yard.	微风吹凉了夏日的院子。	STAGE_3_UPPER	进阶形容词
+w626	thick	/θɪk/	adj.	厚的	That thick dictionary helps everyone.	那本厚词典能帮到每个人。	STAGE_3_UPPER	进阶形容词
+w627	thin	/θɪn/	adj.	薄的；瘦的	Turn the thin pages gently.	轻轻翻动薄薄的书页。	STAGE_3_UPPER	进阶形容词
+w628	round	/raʊnd/	adj.	圆的	The bright moon looks round tonight.	今晚明月看起来圆圆的。	STAGE_3_UPPER	进阶形容词
+w629	sharp	/ʃɑːrp/	adj.	锋利的；敏锐的	Keep a sharp mind during quizzes!	测验时保持敏锐的头脑！	STAGE_3_UPPER	进阶形容词
+w630	smooth	/smuːð/	adj.	光滑的；顺利的	Wish you a smooth study journey!	祝你学习之旅顺顺利利！	STAGE_3_UPPER	进阶形容词
+w631	cleanse	/klenz/	v.	净化；清除	Clear out all mistakes today!	今天把错题全部清零！	STAGE_3_UPPER	进阶形容词
+w632	silver	/ˈsɪlvər/	n.	银色；白银	A silver star marks your progress.	一颗银星记录着你的进步。	STAGE_3_UPPER	进阶形容词
+w633	modern	/ˈmɑːdərn/	adj.	现代的	Modern tools make English fun.	现代工具让学英语变得有趣。	STAGE_3_UPPER	进阶形容词
+w634	ancient	/ˈeɪnʃənt/	adj.	古老的	Discover ancient tales in books.	在书中探索古老传说。	STAGE_3_UPPER	进阶形容词
+w635	wild	/waɪld/	adj.	野生的	Wild swans fly over the lake.	野天鹅飞过湖面。	STAGE_3_UPPER	进阶形容词
+w636	gentle	/ˈdʒentl/	adj.	温柔的	Be gentle with small animals.	温柔对待小动物。	STAGE_3_UPPER	进阶形容词
+w637	lovely	/ˈlʌvli/	adj.	可爱的；美好的	What a lovely sunny morning!	多么美好的阳光清晨！	STAGE_3_UPPER	进阶形容词
+w638	useful	/ˈjuːsfl/	adj.	有用的	These 850 words are super useful!	这850个单词超级实用！	STAGE_3_UPPER	进阶形容词
+w639	wonderful	/ˈwʌndərfl/	adj.	极好的	You did a wonderful job today!	你今天表现得太棒了！	STAGE_3_UPPER	进阶形容词
+w640	perfect	/ˈpɜːrfɪkt/	adj.	完美的	Practice makes perfect!	熟能生巧！	STAGE_3_UPPER	进阶形容词
+w641	ability	/əˈbɪləti/	n.	能力	Build your English reading ability.	提升你的英语阅读能力。	STAGE_4_JUNIOR	抽象名词与品质
+w642	advice	/ədˈvaɪs/	n.	建议	Follow the teacher's helpful advice.	听从老师有益的建议。	STAGE_4_JUNIOR	抽象名词与品质
+w643	age	/eɪdʒ/	n.	年龄；时代	Reading suits learners of every age.	阅读适合各个年龄段的学习者。	STAGE_4_JUNIOR	抽象名词与品质
+w644	amount	/əˈmaʊnt/	n.	数量	Learn a steady amount each day.	每天学习稳定的词量。	STAGE_4_JUNIOR	抽象名词与品质
+w645	area	/ˈeriə/	n.	区域；面积	Create a quiet study area at home.	在家开辟一个安静的学习区。	STAGE_4_JUNIOR	抽象名词与品质
+w646	attention	/əˈtenʃn/	n.	注意力	Pay full attention to word sounds.	全神贯注听单词发音。	STAGE_4_JUNIOR	抽象名词与品质
+w647	balance	/ˈbæləns/	n.	平衡	Keep a good balance of study and play.	保持学习与玩耍的好平衡。	STAGE_4_JUNIOR	抽象名词与品质
+w648	beauty	/ˈbjuːti/	n.	美丽	Notice the beauty of English poems.	感受英文诗歌的美感。	STAGE_4_JUNIOR	抽象名词与品质
+w649	benefit	/ˈbenɪfɪt/	n.	益处	Daily reading brings lasting benefits.	每日阅读带来持久益处。	STAGE_4_JUNIOR	抽象名词与品质
+w650	chance	/tʃæns/	n.	机会	Every quiz is a chance to shine.	每次测验都是闪耀的机会。	STAGE_4_JUNIOR	抽象名词与品质
+w651	choice	/tʃɔɪs/	n.	选择	Reading daily is a wise choice.	每日阅读是明智的选择。	STAGE_4_JUNIOR	抽象名词与品质
+w652	courage	/ˈkɜːrɪdʒ/	n.	勇气	Speak English with courage and joy!	带着勇气和快乐说英语！	STAGE_4_JUNIOR	抽象名词与品质
+w653	culture	/ˈkʌltʃər/	n.	文化	Language opens doors to new cultures.	语言开启了解新文化的大门。	STAGE_4_JUNIOR	抽象名词与品质
+w654	custom	/ˈkʌstəm/	n.	习俗	Learn about interesting world customs.	了解有趣的各国习俗。	STAGE_4_JUNIOR	抽象名词与品质
+w655	danger	/ˈdeɪndʒər/	n.	危险	Signal lights warn us of danger.	信号灯提醒我们注意危险。	STAGE_4_JUNIOR	抽象名词与品质
+w656	decision	/dɪˈsɪʒn/	n.	决定	Make a decision to keep your streak.	下定决心保持你的连胜打卡。	STAGE_4_JUNIOR	抽象名词与品质
+w657	detail	/ˈdiːteɪl/	n.	细节	Notice every spelling detail!	留意每一个拼写细节！	STAGE_4_JUNIOR	抽象名词与品质
+w658	difference	/ˈdɪfrəns/	n.	差异；不同	Spot the difference between two words.	找出两个单词之间的差异。	STAGE_4_JUNIOR	抽象名词与品质
+w659	difficulty	/ˈdɪfɪkəlti/	n.	困难	Overcome difficulty step by step.	一步一步克服困难。	STAGE_4_JUNIOR	抽象名词与品质
+w660	direction	/dəˈrekʃn/	n.	方向	A compass shows the north direction.	指南针指明北方。	STAGE_4_JUNIOR	抽象名词与品质
+w661	duty	/ˈduːti/	n.	责任	Doing homework is a student's duty.	做作业是学生的责任。	STAGE_4_JUNIOR	抽象名词与品质
+w662	effort	/ˈefərt/	n.	努力	Every small effort brings progress.	每一次小小的努力都带来进步。	STAGE_4_JUNIOR	抽象名词与品质
+w663	energy	/ˈenərdʒi/	n.	精力；能量	Start learning with fresh energy!	带着满满精力开始学习！	STAGE_4_JUNIOR	抽象名词与品质
+w664	example	/ɪɡˈzæmpl/	n.	例子	Read the example sentence aloud.	大声朗读这个例句。	STAGE_4_JUNIOR	抽象名词与品质
+w665	exercise	/ˈeksərsaɪz/	n.	练习；锻炼	Finish one spelling exercise daily.	每天完成一次拼写练习。	STAGE_4_JUNIOR	抽象名词与品质
+w666	experience	/ɪkˈspɪriəns/	n.	经验；经历	Mistakes turn into rich experience.	错题会转化为宝贵经验。	STAGE_4_JUNIOR	抽象名词与品质
+w667	fact	/fækt/	n.	事实	Check a science fact in English.	用英语了解一个科学事实。	STAGE_4_JUNIOR	抽象名词与品质
+w668	fear	/fɪr/	n.	恐惧	Practice drives away fear of tests.	练习能赶走对考试的恐惧。	STAGE_4_JUNIOR	抽象名词与品质
+w669	feeling	/ˈfiːlɪŋ/	n.	感受；情感	Describe your happy feeling today.	描述一下你今天快乐的感受。	STAGE_4_JUNIOR	抽象名词与品质
+w670	force	/fɔːrs/	n.	力量；迫使	Wind is a powerful natural force.	风是一种强大的自然力量。	STAGE_4_JUNIOR	抽象名词与品质
+w671	form	/fɔːrm/	n.	形式；表格	Learn both singular and plural forms.	学习单数和复数形式。	STAGE_4_JUNIOR	抽象名词与品质
+w672	freedom	/ˈfriːdəm/	n.	自由	Knowledge gives your mind freedom.	知识赋予头脑自由。	STAGE_4_JUNIOR	抽象名词与品质
+w673	goal	/ɡəʊl/	n.	目标	Reach your fifteen-word goal today!	达成今天十五个词的目标！	STAGE_4_JUNIOR	抽象名词与品质
+w674	habit	/ˈhæbɪt/	n.	习惯	Daily check-in builds a great habit.	每日打卡养成好习惯。	STAGE_4_JUNIOR	抽象名词与品质
+w675	health	/helθ/	n.	健康	Good sleep supports your health.	优质睡眠有助于健康。	STAGE_4_JUNIOR	抽象名词与品质
+w676	history	/ˈhɪstəri/	n.	历史	Read about castle history in books.	在书里读读城堡的历史。	STAGE_4_JUNIOR	抽象名词与品质
+w677	idea	/aɪˈdiːə/	n.	想法；主意	Write down every bright idea!	记下每一个好点子！	STAGE_4_JUNIOR	抽象名词与品质
+w678	importance	/ɪmˈpɔːrtns/	n.	重要性	Understand the importance of review.	理解复习的重要性。	STAGE_4_JUNIOR	抽象名词与品质
+w679	information	/ˌɪnfərˈmeɪʃn/	n.	信息	Find key information in the text.	在文章中找到关键信息。	STAGE_4_JUNIOR	抽象名词与品质
+w680	interest	/ˈɪntrəst/	n.	兴趣	Stories spark strong interest in English.	故事能激发对英语的浓厚兴趣。	STAGE_4_JUNIOR	社会与科学
+w681	issue	/ˈɪʃuː/	n.	问题；议题	Solve tricky spelling issues early.	尽早解决棘手的拼写问题。	STAGE_4_JUNIOR	社会与科学
+w682	knowledge	/ˈnɑːlɪdʒ/	n.	知识	Step into the castle of knowledge!	踏入知识的城堡吧！	STAGE_4_JUNIOR	社会与科学
+w683	language	/ˈlæŋɡwɪdʒ/	n.	语言	English is a fun global language.	英语是一门有趣的国际语言。	STAGE_4_JUNIOR	社会与科学
+w684	law	/lɔː/	n.	法律；规律	Learn the basic laws of nature.	了解大自然的基本规律。	STAGE_4_JUNIOR	社会与科学
+w685	level	/ˈlevl/	n.	水平；等级	Advance from starter to junior level!	从启蒙级进阶到初中级！	STAGE_4_JUNIOR	社会与科学
+w686	life	/laɪf/	n.	生活；生命	Books make daily life colorful.	书籍让日常生活五彩缤纷。	STAGE_4_JUNIOR	社会与科学
+w687	luck	/lʌk/	n.	运气	Good luck on your spelling quest!	祝你在拼写闯关中好运！	STAGE_4_JUNIOR	社会与科学
+w688	manner	/ˈmænər/	n.	方式；礼貌	Good manners earn everyone's respect.	好礼貌赢得大家尊重。	STAGE_4_JUNIOR	社会与科学
+w689	matter	/ˈmætər/	n.	事情；物质	No matter how hard, keep going!	无论多难，继续前进！	STAGE_4_JUNIOR	社会与科学
+w690	meaning	/ˈmiːnɪŋ/	n.	意思；意义	Match each word to its meaning.	把每个单词和它的意思配对。	STAGE_4_JUNIOR	社会与科学
+w691	memory	/ˈmeməri/	n.	记忆	Spaced review sharpens your memory.	间隔复习能增强记忆力。	STAGE_4_JUNIOR	社会与科学
+w692	message	/ˈmesɪdʒ/	n.	消息；信息	Read the prince's encouragement message!	阅读王子的鼓励寄语！	STAGE_4_JUNIOR	社会与科学
+w693	method	/ˈmeθəd/	n.	方法	Listening and spelling is a great method.	听读加拼写是个很棒的方法。	STAGE_4_JUNIOR	社会与科学
+w694	mind	/maɪnd/	n.	头脑；介意	Keep an open mind when learning.	学习时保持开放的心态。	STAGE_4_JUNIOR	社会与科学
+w695	mistake	/mɪˈsteɪk/	n.	错误	Review every mistake to grow stronger.	复习每一道错题会让你更强。	STAGE_4_JUNIOR	社会与科学
+w696	moment	/ˈməʊmənt/	n.	时刻；片刻	Enjoy this proud medal moment!	享受这骄傲的授勋时刻！	STAGE_4_JUNIOR	社会与科学
+w697	news	/nuːz/	n.	新闻；消息	Share the good news with family!	把好消息分享给家人吧！	STAGE_4_JUNIOR	社会与科学
+w698	noise	/nɔɪz/	n.	噪音	Close the window to block street noise.	关上窗户隔绝街道噪音。	STAGE_4_JUNIOR	社会与科学
+w699	number	/ˈnʌmbər/	n.	数字；数量	Check the number of mastered words.	看看已经掌握的单词数量。	STAGE_4_JUNIOR	社会与科学
+w700	opinion	/əˈpɪnjən/	n.	观点；意见	Share your honest opinion in class.	在课堂上分享你的真实想法。	STAGE_4_JUNIOR	社会与科学
+w701	order	/ˈɔːrdər/	n.	顺序；命令	Tap the letters in the right order!	按正确顺序点击字母！	STAGE_4_JUNIOR	社会与科学
+w702	part	/pɑːrt/	n.	部分	Every word is part of a story.	每个词都是故事的一部分。	STAGE_4_JUNIOR	社会与科学
+w703	peace	/piːs/	n.	和平；宁静	Read in peace by the warm window.	在温暖的窗边静静阅读。	STAGE_4_JUNIOR	社会与科学
+w704	period	/ˈpɪriəd/	n.	时期；句号	Add a period at the end of sentences.	在句子末尾加上句号。	STAGE_4_JUNIOR	社会与科学
+w705	plan	/plæn/	n.	计划	Follow your fifteen-word daily plan.	按每日十五词计划学习。	STAGE_4_JUNIOR	社会与科学
+w706	point	/pɔɪnt/	n.	要点；分数	You scored another ten points!	你又得了十分！	STAGE_4_JUNIOR	社会与科学
+w707	population	/ˌpɑːpjuˈleɪʃn/	n.	人口	The city has a growing population.	这座城市的人口在不断增长。	STAGE_4_JUNIOR	社会与科学
+w708	power	/ˈpaʊər/	n.	力量；电力	Knowledge is real power!	知识就是真正的力量！	STAGE_4_JUNIOR	社会与科学
+w709	practice	/ˈpræktɪs/	n.	练习	Daily practice builds lasting skill.	每日练习练就持久本领。	STAGE_4_JUNIOR	社会与科学
+w710	price	/praɪs/	n.	价格	Compare the price before buying.	购买前先比较一下价格。	STAGE_4_JUNIOR	社会与科学
+w711	problem	/ˈprɑːbləm/	n.	问题；难题	Solve this problem together!	我们一起解决这个难题！	STAGE_4_JUNIOR	社会与科学
+w712	process	/ˈprɑːses/	n.	过程	Enjoy the fun learning process.	享受有趣的学习过程。	STAGE_4_JUNIOR	社会与科学
+w713	program	/ˈprəʊɡræm/	n.	节目；程序	Join our summer reading program.	加入我们的暑期阅读计划。	STAGE_4_JUNIOR	社会与科学
+w714	progress	/ˈprɑːɡres/	n.	进步	Look at your amazing progress!	看看你惊人的进步！	STAGE_4_JUNIOR	社会与科学
+w715	project	/ˈprɑːdʒekt/	n.	项目；课题	Finish your English poster project.	完成你的英语海报课题。	STAGE_4_JUNIOR	社会与科学
+w716	promise	/ˈprɑːmɪs/	n.	承诺	Keep your promise to read daily.	信守每天阅读的承诺。	STAGE_4_JUNIOR	社会与科学
+w717	purpose	/ˈpɜːrpəs/	n.	目的	Study with a clear purpose in mind.	带着明确的目标学习。	STAGE_4_JUNIOR	社会与科学
+w718	quality	/ˈkwɑːləti/	n.	品质；质量	Focus on quality, not just speed.	注重学习质量，而不只是速度。	STAGE_4_JUNIOR	社会与科学
+w719	question	/ˈkwestʃən/	n.	问题	Answer five questions to pass!	答对五道题就能通关！	STAGE_4_JUNIOR	学术与核心名词
+w720	reason	/ˈriːzn/	n.	原因；理由	Every grammar rule has a reason.	每条语法规则都有原因。	STAGE_4_JUNIOR	学术与核心名词
+w721	record	/ˈrekərd/	n.	记录	Break your longest check-in record!	打破你的最长打卡记录！	STAGE_4_JUNIOR	学术与核心名词
+w722	relation	/rɪˈleɪʃn/	n.	关系	Explore the relation between words.	探索单词之间的联系。	STAGE_4_JUNIOR	学术与核心名词
+w723	report	/rɪˈpɔːrt/	n.	报告	Read your weekly progress report.	查看你的每周学习报告。	STAGE_4_JUNIOR	学术与核心名词
+w724	research	/ˈriːsɜːrtʃ/	n.	研究	Research shows daily review works best.	研究表明每日复习效果最好。	STAGE_4_JUNIOR	学术与核心名词
+w725	respect	/rɪˈspekt/	n.	尊重	Treat teachers and classmates with respect.	尊重老师和同学。	STAGE_4_JUNIOR	学术与核心名词
+w726	result	/rɪˈzʌlt/	n.	结果	Celebrate your great quiz result!	庆祝你出色的测验成绩！	STAGE_4_JUNIOR	学术与核心名词
+w727	role	/rəʊl/	n.	角色；作用	Play the main role in your story!	在你的故事里当主角！	STAGE_4_JUNIOR	学术与核心名词
+w728	rule	/ruːl/	n.	规则	Learn one simple spelling rule today.	今天学一条简单的拼写规则。	STAGE_4_JUNIOR	学术与核心名词
+w729	safety	/ˈseɪfti/	n.	安全	Road safety always comes first.	道路安全永远排在第一位。	STAGE_4_JUNIOR	学术与核心名词
+w730	science	/ˈsaɪəns/	n.	科学	Science explains how rainbows form.	科学解释了彩虹如何形成。	STAGE_4_JUNIOR	学术与核心名词
+w731	secret	/ˈsiːkrət/	n.	秘密	Daily practice is the secret to fluency.	每日练习是流利表达的秘诀。	STAGE_4_JUNIOR	学术与核心名词
+w732	sense	/sens/	n.	感觉；意义	Read the whole sentence so it makes sense.	通读整句话以理解意思。	STAGE_4_JUNIOR	学术与核心名词
+w733	service	/ˈsɜːrvɪs/	n.	服务	Community service teaches kindness.	社区服务教会我们善良。	STAGE_4_JUNIOR	学术与核心名词
+w734	shape	/ʃeɪp/	n.	形状	Learn the names of basic shapes.	学习基本形状的名称。	STAGE_4_JUNIOR	学术与核心名词
+w735	side	/saɪd/	n.	侧面；一边	Look at both sides of the flashcard.	看看闪卡的正反两面。	STAGE_4_JUNIOR	学术与核心名词
+w736	sight	/saɪt/	n.	视力；景象	The sunrise over hills is a lovely sight.	山丘上的日出真是美妙景象。	STAGE_4_JUNIOR	学术与核心名词
+w737	silence	/ˈsaɪləns/	n.	安静；沉默	Reading in silence helps concentration.	静静阅读有助于专注。	STAGE_4_JUNIOR	学术与核心名词
+w738	size	/saɪz/	n.	尺寸；大小	Adjust the card text size comfortably.	调整到舒适的卡片字号。	STAGE_4_JUNIOR	学术与核心名词
+w739	skill	/skɪl/	n.	技能	Listening is a key English skill.	听力是一项关键的英语技能。	STAGE_4_JUNIOR	学术与核心名词
+w740	society	/səˈsaɪəti/	n.	社会；社团	Kind students build a warm society.	善良的学生共建温暖的社会。	STAGE_4_JUNIOR	学术与核心名词
+w741	solution	/səˈluːʃn/	n.	解决办法	Find the solution to this puzzle!	找出这道谜题的答案！	STAGE_4_JUNIOR	学术与核心名词
+w742	sound	/saʊnd/	n.	声音	Listen closely to the vowel sound.	仔细听元音的发音。	STAGE_4_JUNIOR	学术与核心名词
+w743	speed	/spiːd/	n.	速度	Switch to slow speed when needed.	需要时切换到慢速朗读。	STAGE_4_JUNIOR	学术与核心名词
+w744	spirit	/ˈspɪrɪt/	n.	精神；勇气	Keep a cheerful learning spirit!	保持愉快的学习精神！	STAGE_4_JUNIOR	学术与核心名词
+w745	stage	/steɪdʒ/	n.	阶段；舞台	Unlock stage four: junior core words!	解锁第四阶段：初中核心词汇！	STAGE_4_JUNIOR	学术与核心名词
+w746	standard	/ˈstændərd/	n.	标准	Hear standard English pronunciation.	听标准的英语发音。	STAGE_4_JUNIOR	学术与核心名词
+w747	state	/steɪt/	n.	状态；国家	Check your mastery state anytime.	随时查看你的掌握状态。	STAGE_4_JUNIOR	学术与核心名词
+w748	step	/step/	n.	步骤；脚步	Take one confident step every day.	每天迈出自信的一步。	STAGE_4_JUNIOR	学术与核心名词
+w749	strength	/streŋθ/	n.	力量；长处	Find your strength in steady practice.	在稳步练习中找到你的长处。	STAGE_4_JUNIOR	学术与核心名词
+w750	subject	/ˈsʌbdʒɪkt/	n.	科目；主题	English is my favorite school subject.	英语是我最喜欢的学科。	STAGE_4_JUNIOR	学术与核心名词
+w751	success	/səkˈses/	n.	成功	Consistent check-ins bring success.	坚持打卡带来成功。	STAGE_4_JUNIOR	学术与核心名词
+w752	support	/səˈpɔːrt/	n.	支持	Parents' support helps kids shine.	父母的支持帮助孩子闪耀。	STAGE_4_JUNIOR	学术与核心名词
+w753	surface	/ˈsɜːrfɪs/	n.	表面	Raindrops ripple on the lake surface.	雨滴在湖面上泛起涟漪。	STAGE_4_JUNIOR	学术与核心名词
+w754	system	/ˈsɪstəm/	n.	系统	Our medal system rewards daily effort.	勋章体系奖励每日的努力。	STAGE_4_JUNIOR	学术与核心名词
+w755	task	/tæsk/	n.	任务	Complete today's learning task!	完成今天的学习任务！	STAGE_4_JUNIOR	学术与核心名词
+w756	technology	/tekˈnɑːlədʒi/	n.	科技	Technology brings libraries to our hands.	科技把图书馆带到我们手中。	STAGE_4_JUNIOR	学术与核心名词
+w757	thought	/θɔːt/	n.	思考；想法	Express your thought in simple English.	用简单的英语表达你的想法。	STAGE_4_JUNIOR	学术与核心名词
+w758	truth	/truːθ/	n.	真相；真理	Always speak the honest truth.	永远说诚实的真话。	STAGE_4_JUNIOR	学术与核心名词
+w759	accept	/əkˈsept/	v.	接受	Accept the challenge with a smile!	微笑着接受挑战吧！	STAGE_4_JUNIOR	初中核心动词
+w760	achieve	/əˈtʃiːv/	v.	实现；达成	Achieve your 850-word milestone!	达成你的 850 词里程碑！	STAGE_4_JUNIOR	初中核心动词
+w761	act	/ækt/	v.	行动；表演	Act out the story with friends.	和朋友一起把故事演出来。	STAGE_4_JUNIOR	初中核心动词
+w762	add	/æd/	v.	增加	Add tricky words to review later.	把难词加入稍后复习列表。	STAGE_4_JUNIOR	初中核心动词
+w763	admire	/ədˈmaɪər/	v.	钦佩；欣赏	Admire the starry night from the tower.	从高塔上欣赏星空。	STAGE_4_JUNIOR	初中核心动词
+w764	advise	/ədˈvaɪz/	v.	建议	Teachers advise reading aloud daily.	老师建议每天大声朗读。	STAGE_4_JUNIOR	初中核心动词
+w765	afford	/əˈfɔːrd/	v.	负担得起	Save pocket money until you afford it.	攒好零花钱直到买得起它。	STAGE_4_JUNIOR	初中核心动词
+w766	appear	/əˈpɪr/	v.	出现	A gold star appears after you finish!	完成后会出现一颗金星！	STAGE_4_JUNIOR	初中核心动词
+w767	apply	/əˈplaɪ/	v.	应用；申请	Apply new words in daily conversation.	在日常对话中运用新词。	STAGE_4_JUNIOR	初中核心动词
+w768	argue	/ˈɑːrɡjuː/	v.	争论	Discuss politely instead of arguing.	礼貌讨论，不要争吵。	STAGE_4_JUNIOR	初中核心动词
+w769	arrange	/əˈreɪndʒ/	v.	安排；整理	Arrange the letter tiles into a word.	把字母块排成一个单词。	STAGE_4_JUNIOR	初中核心动词
+w770	attend	/əˈtend/	v.	参加；出席	Attend the English corner every Friday.	每周五参加英语角。	STAGE_4_JUNIOR	初中核心动词
+w771	avoid	/əˈvɔɪd/	v.	避免	Review notes to avoid repeat errors.	复习笔记以避免重复犯错。	STAGE_4_JUNIOR	初中核心动词
+w772	beat	/biːt/	v.	击败；敲打	Beat your previous quiz score!	超越你之前的测验成绩！	STAGE_4_JUNIOR	初中核心动词
+w773	belong	/bɪˈlɔːŋ/	v.	属于	These 850 words belong to your toolkit!	这 850 个词都属于你的工具箱！	STAGE_4_JUNIOR	初中核心动词
+w774	blame	/bleɪm/	v.	责备	Do not blame yourself for typos.	不要因为拼写错误而责怪自己。	STAGE_4_JUNIOR	初中核心动词
+w775	blow	/bləʊ/	v.	吹	Soft winds blow across the meadow.	微风吹过草地。	STAGE_4_JUNIOR	初中核心动词
+w776	breathe	/briːð/	v.	呼吸	Breathe deeply before speaking aloud.	大声朗读前先深呼吸。	STAGE_4_JUNIOR	初中核心动词
+w777	burn	/bɜːrn/	v.	燃烧	Warm candles burn inside the study.	书房里燃着温暖的蜡烛。	STAGE_4_JUNIOR	初中核心动词
+w778	celebrate	/ˈselɪbreɪt/	v.	庆祝	Celebrate your 7-day check-in streak!	庆祝你的 7 天连续打卡！	STAGE_4_JUNIOR	初中核心动词
+w779	cheer	/tʃɪr/	v.	欢呼；鼓舞	Cheer for every tiny improvement!	为每一个微小进步欢呼！	STAGE_4_JUNIOR	初中核心动词
+w780	claim	/kleɪm/	v.	认领；声称	Claim your shiny royal medal!	领取你的闪亮皇家勋章！	STAGE_4_JUNIOR	初中核心动词
+w781	combine	/kəmˈbaɪn/	v.	结合	Combine sound and spelling to remember.	把发音和拼写结合起来记忆。	STAGE_4_JUNIOR	初中核心动词
+w782	comfort	/ˈkʌmfərt/	v.	安慰；舒适	Kind friends comfort you when sad.	难过时善良的朋友会安慰你。	STAGE_4_JUNIOR	初中核心动词
+w783	communicate	/kəˈmjuːnɪkeɪt/	v.	交流	Learn English to communicate globally.	学英语以便和全世界交流。	STAGE_4_JUNIOR	初中核心动词
+w784	complain	/kəmˈpleɪn/	v.	抱怨	Smile and solve problems instead of complaining.	微笑着解决问题，而不是抱怨。	STAGE_4_JUNIOR	初中核心动词
+w785	complete	/kəmˈpliːt/	v.	完成	Complete today's set of fifteen words.	完成今天这组十五个单词。	STAGE_4_JUNIOR	初中核心动词
+w786	concern	/kənˈsɜːrn/	v.	关心；涉及	Good teachers care about students' concerns.	好老师关心学生们的想法。	STAGE_4_JUNIOR	初中核心动词
+w787	confirm	/kənˈfɜːrm/	v.	确认	Tap Confirm to check your spelling.	点击确认来检查你的拼写。	STAGE_4_JUNIOR	初中核心动词
+w788	connect	/kəˈnekt/	v.	连接	Connect each English word to a picture.	把每个英语单词和画面联系起来。	STAGE_4_JUNIOR	初中核心动词
+w789	consider	/kənˈsɪdər/	v.	考虑	Consider setting a twenty-word goal!	考虑挑战一下每日二十词目标！	STAGE_4_JUNIOR	初中核心动词
+w790	contain	/kənˈteɪn/	v.	包含	This app contains 850 classic words.	这款应用包含 850 个经典单词。	STAGE_4_JUNIOR	初中核心动词
+w791	continue	/kənˈtɪnjuː/	v.	继续	Continue your amazing reading streak!	继续保持你了不起的阅读连胜！	STAGE_4_JUNIOR	初中核心动词
+w792	control	/kənˈtrəʊl/	v.	控制	Control the audio speed as you like.	按你的喜好控制朗读语速。	STAGE_4_JUNIOR	初中核心动词
+w793	correct	/kəˈrekt/	v.	改正；正确的	Correct every mistake in your notebook!	在错题本里订正每一道错题！	STAGE_4_JUNIOR	初中核心动词
+w794	cost	/kɔːst/	v.	花费	A smile costs nothing but means a lot.	微笑不用花钱却意义非凡。	STAGE_4_JUNIOR	初中核心动词
+w795	create	/kriˈeɪt/	v.	创造	Create your own example sentences.	创作你自己的例句吧。	STAGE_4_JUNIOR	初中核心动词
+w796	damage	/ˈdæmɪdʒ/	v.	损坏	Do not damage borrowed library books.	不要损坏从图书馆借来的书。	STAGE_4_JUNIOR	初中核心动词
+w797	deal	/diːl/	v.	处理；交易	Deal with hard words one by one.	一个接一个攻克难词。	STAGE_4_JUNIOR	初中核心动词
+w798	defend	/dɪˈfend/	v.	保卫；防御	Defend your daily streak like a knight!	像骑士一样守护你的每日打卡！	STAGE_4_JUNIOR	初中核心动词
+w799	depend	/dɪˈpend/	v.	依靠；取决于	Progress depends on steady daily effort.	进步取决于每天稳步的努力。	STAGE_4_JUNIOR	初中核心动词
+w800	develop	/dɪˈveləp/	v.	发展；养成	Develop a strong vocabulary foundation.	打好坚实的词汇基础。	STAGE_4_JUNIOR	初中核心动词
+w801	discuss	/dɪˈskʌs/	v.	讨论	Discuss new stories with your classmates.	和同学们讨论新故事。	STAGE_4_JUNIOR	初中核心动词
+w802	divide	/dɪˈvaɪd/	v.	划分；除以	Divide 850 words into four stages!	把 850 个单词分成四个学段！	STAGE_4_JUNIOR	初中核心动词
+w803	doubt	/daʊt/	v.	怀疑	Never doubt your ability to learn!	永远不要怀疑你的学习能力！	STAGE_4_JUNIOR	初中核心动词
+w804	encourage	/ɪnˈkɜːrɪdʒ/	v.	鼓励	Medals encourage kids to keep going.	勋章鼓励孩子们坚持下去。	STAGE_4_JUNIOR	初中核心动词
+w805	examine	/ɪɡˈzæmɪn/	v.	检查；检验	Examine each letter before submitting.	提交前检查一下每个字母。	STAGE_4_JUNIOR	初中核心动词
+w806	expect	/ɪkˈspekt/	v.	期待	Expect joyful progress every week!	期待每周的快乐进步！	STAGE_4_JUNIOR	初中核心动词
+w807	express	/ɪkˈspres/	v.	表达	Express yourself clearly in English.	用英语清晰地表达自己。	STAGE_4_JUNIOR	初中核心动词
+w808	fail	/feɪl/	v.	失败	Even if you fail once, try again!	即使错了一次，再试一次就好！	STAGE_4_JUNIOR	初中核心动词
+w809	fit	/fɪt/	v.	适合；健康	Keep fit by running outdoors.	通过户外跑步保持健康。	STAGE_4_JUNIOR	初中核心动词
+w810	focus	/ˈfəʊkəs/	v.	专注	Focus on fifteen words at a time.	每次专注于十五个单词。	STAGE_4_JUNIOR	初中核心动词
+w811	gather	/ˈɡæðər/	v.	聚集；收集	Gather around the prince for storytime!	围到王子身边听故事吧！	STAGE_4_JUNIOR	初中核心动词
+w812	guide	/ɡaɪd/	v.	引导；向导	Let the prince guide your English path.	让王子引领你的英语学习之路。	STAGE_4_JUNIOR	初中核心动词
+w813	about	/əˈbaʊt/	prep.	关于；大约	Read a book about brave knights.	读一本关于勇敢骑士的书。	STAGE_4_JUNIOR	连词与高频词
+w814	above	/əˈbʌv/	prep.	在……之上	Stars twinkle above the castle roof.	星星在城堡屋顶上方闪烁。	STAGE_4_JUNIOR	连词与高频词
+w815	across	/əˈkrɔːs/	prep.	穿过	Sail across the sparkling blue sea.	乘船渡过闪闪发光的蓝海。	STAGE_4_JUNIOR	连词与高频词
+w816	after	/ˈæftər/	prep.	在……之后	Play outside after finishing homework.	写完作业后再去外面玩。	STAGE_4_JUNIOR	连词与高频词
+w817	against	/əˈɡenst/	prep.	反对；靠着	Lean the ladder against the wall.	把梯子靠在墙上。	STAGE_4_JUNIOR	连词与高频词
+w818	almost	/ˈɔːlməʊst/	adv.	几乎	You have almost finished today's goal!	你几乎已经完成今天的目标了！	STAGE_4_JUNIOR	连词与高频词
+w819	alone	/əˈləʊn/	adv.	独自	Read alone or with your parents.	独自阅读或和父母一起阅读。	STAGE_4_JUNIOR	连词与高频词
+w820	along	/əˈlɔːŋ/	prep.	沿着	Stroll along the quiet riverside.	沿着宁静的河边漫步。	STAGE_4_JUNIOR	连词与高频词
+w821	already	/ɔːlˈredi/	adv.	已经	You already mastered 100 words!	你已经掌握了一百个单词！	STAGE_4_JUNIOR	连词与高频词
+w822	although	/ɔːlˈðəʊ/	conj.	虽然	Keep trying although a word looks long.	虽然单词看起来长，也要继续尝试。	STAGE_4_JUNIOR	连词与高频词
+w823	among	/əˈmʌŋ/	prep.	在……之中	This book is popular among students.	这本书在学生中很受欢迎。	STAGE_4_JUNIOR	连词与高频词
+w824	another	/əˈnʌðər/	det.	另一个	Let us try another spelling quiz!	我们再来一次拼写测验吧！	STAGE_4_JUNIOR	连词与高频词
+w825	around	/əˈraʊnd/	prep.	围绕；大约	Travel around the world in books.	在书海里环游世界。	STAGE_4_JUNIOR	连词与高频词
+w826	because	/bɪˈkɔːz/	conj.	因为	I smile because I earned a badge!	我微笑，因为我赢得了一枚勋章！	STAGE_4_JUNIOR	连词与高频词
+w827	before	/bɪˈfɔːr/	prep.	在……之前	Listen twice before choosing an answer.	选答案前先听两遍发音。	STAGE_4_JUNIOR	连词与高频词
+w828	besides	/bɪˈsaɪdz/	prep.	除了……之外	Besides reading, try spelling aloud!	除了朗读，也试试拼写吧！	STAGE_4_JUNIOR	连词与高频词
+w829	both	/bəʊθ/	det.	两者都	Both listening and spelling help memory.	听力和拼写都有助于记忆。	STAGE_4_JUNIOR	连词与高频词
+w830	during	/ˈdʊrɪŋ/	prep.	在……期间	Stay focused during the five-minute quiz.	在五分钟小测期间保持专注。	STAGE_4_JUNIOR	连词与高频词
+w831	either	/ˈiːðər/	det.	两者之一	Pick either fast or slow audio speed.	选择正常语速或慢速朗读都可以。	STAGE_4_JUNIOR	连词与高频词
+w832	enough	/ɪˈnʌf/	adv.	足够地	Practice enough and you will succeed!	练习足够多，你一定会成功！	STAGE_4_JUNIOR	连词与高频词
+w833	especially	/ɪˈspeʃəli/	adv.	尤其	Review mistakes, especially spelling ones.	复习错题，尤其是拼写错题。	STAGE_4_JUNIOR	连词与高频词
+w834	even	/ˈiːvn/	adv.	甚至	Even ten minutes daily works wonders!	哪怕每天十分钟也能创造奇迹！	STAGE_4_JUNIOR	连词与高频词
+w835	ever	/ˈevər/	adv.	曾经	Have you ever unlocked the 30-day crown?	你解锁过30天皇冠勋章吗？	STAGE_4_JUNIOR	连词与高频词
+w836	every	/ˈevri/	det.	每一个	Every single day brings new growth.	每一天都带来新的成长。	STAGE_4_JUNIOR	连词与高频词
+w837	except	/ɪkˈsept/	prep.	除了	All days are checked except Sunday.	除了周日外每天都打卡了。	STAGE_4_JUNIOR	连词与高频词
+w838	finally	/ˈfaɪnəli/	adv.	终于	Finally, I mastered all 850 words!	我终于掌握了全部850个单词！	STAGE_4_JUNIOR	连词与高频词
+w839	however	/haʊˈevər/	adv.	然而	It looks hard; however, you can do it!	它看起来难，然而你能做到！	STAGE_4_JUNIOR	连词与高频词
+w840	instead	/ɪnˈsted/	adv.	代替；反而	Review mistakes instead of skipping them.	复习错题，而不是跳过它们。	STAGE_4_JUNIOR	连词与高频词
+w841	maybe	/ˈmeɪbi/	adv.	也许	Maybe you will finish two units today!	也许你今天能学完两个单元！	STAGE_4_JUNIOR	连词与高频词
+w842	neither	/ˈniːðər/	det.	两者都不	Neither hurry nor worry while studying.	学习时既不要慌张，也不要焦虑。	STAGE_4_JUNIOR	连词与高频词
+w843	perhaps	/pərˈhæps/	adv.	或许	Perhaps this word is easier than it looks.	或许这个词比看上去简单得多。	STAGE_4_JUNIOR	连词与高频词
+w844	quite	/kwaɪt/	adv.	相当；非常	Your English pronunciation is quite good!	你的英语发音相当不错！	STAGE_4_JUNIOR	连词与高频词
+w845	rather	/ˈræðər/	adv.	相当；宁愿	Read slowly rather than rushing through.	慢慢读，而不是草草掠过。	STAGE_4_JUNIOR	连词与高频词
+w846	several	/ˈsevrəl/	det.	几个	Repeat tricky words several times.	把难词多重复几遍。	STAGE_4_JUNIOR	连词与高频词
+w847	since	/sɪns/	conj.	自从；既然	I have learned 200 words since last month!	从上个月以来我已经学了200个词！	STAGE_4_JUNIOR	连词与高频词
+w848	though	/ðəʊ/	conj.	尽管	Keep smiling though the quiz is challenging.	尽管测验有挑战，也要保持微笑。	STAGE_4_JUNIOR	连词与高频词
+w849	through	/θruː/	prep.	通过；穿过	Read through the story from start to end.	把故事从头到尾读一遍。	STAGE_4_JUNIOR	连词与高频词
+w850	until	/ənˈtɪl/	conj.	直到	Practice until the badge turns bright gold!	一直练习，直到勋章变成闪亮金色！	STAGE_4_JUNIOR	连词与高频词

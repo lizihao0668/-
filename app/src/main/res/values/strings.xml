@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">王子学英语</string>
+    <string name="auth_title">王子学英语</string>
+    <string name="auth_subtitle">850 个经典基础词 · 小学启蒙到初中进阶</string>
+    <string name="auth_google_button">使用 Google 账号开启学习</string>
+    <string name="auth_sync_hint">登录后自动云端保存打卡天数、错题本与王子勋章</string>
+    <string name="nav_home">今日学习</string>
+    <string name="nav_mistakes">错题本</string>
+    <string name="nav_checkin">打卡勋章</string>
+    <string name="nav_wordbook">850词库</string>
 </resources>

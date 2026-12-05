@@ -1,0 +1,182 @@
+{
+  "entities": {
+    "UserLearningProfile": {
+      "title": "UserLearningProfile",
+      "description": "Learner profile, study preferences, check-in streaks, and unlocked prince medals.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase Auth UID."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Learner display name."
+        },
+        "dailyGoal": {
+          "type": "integer",
+          "description": "Target words per day (5 to 50, default 15)."
+        },
+        "speechRatePercent": {
+          "type": "integer",
+          "description": "TTS speech rate percentage (75 for slow, 100 for normal)."
+        },
+        "currentStreak": {
+          "type": "integer",
+          "description": "Current consecutive check-in days."
+        },
+        "longestStreak": {
+          "type": "integer",
+          "description": "Longest consecutive check-in days."
+        },
+        "lastCheckInDate": {
+          "type": "string",
+          "description": "Most recent check-in date in YYYY-MM-DD format or empty."
+        },
+        "totalMasteredCount": {
+          "type": "integer",
+          "description": "Total mastered words count from the 850 curriculum."
+        },
+        "unlockedMedalIds": {
+          "type": "array",
+          "description": "Bounded list of unlocked prince medal identifiers (max 20)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "dailyGoal",
+        "speechRatePercent",
+        "currentStreak",
+        "longestStreak",
+        "lastCheckInDate",
+        "totalMasteredCount",
+        "unlockedMedalIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WordProgressRecord": {
+      "title": "WordProgressRecord",
+      "description": "Per-word learning status, mistake count, and mastery streak.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "wordId": {
+          "type": "string",
+          "description": "Curriculum word ID (e.g. w001 to w850)."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["LEARNING", "MISTAKE", "MASTERED"],
+          "description": "Current mastery state of the word."
+        },
+        "wrongCount": {
+          "type": "integer",
+          "description": "Cumulative wrong attempts for this word."
+        },
+        "correctStreak": {
+          "type": "integer",
+          "description": "Consecutive correct quiz answers."
+        },
+        "lastWrongDate": {
+          "type": "string",
+          "description": "Date of most recent mistake in YYYY-MM-DD format or empty."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "wordId",
+        "status",
+        "wrongCount",
+        "correctStreak",
+        "lastWrongDate",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DailyCheckInRecord": {
+      "title": "DailyCheckInRecord",
+      "description": "Daily check-in log keyed by YYYY-MM-DD.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID."
+        },
+        "dateKey": {
+          "type": "string",
+          "description": "Calendar date in YYYY-MM-DD format."
+        },
+        "wordsReviewed": {
+          "type": "integer",
+          "description": "Number of words practiced on this date."
+        },
+        "quizCorrectCount": {
+          "type": "integer",
+          "description": "Number of quiz answers correct on this date."
+        },
+        "goalMet": {
+          "type": "boolean",
+          "description": "Whether the daily check-in goal was completed."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "dateKey",
+        "wordsReviewed",
+        "quizCorrectCount",
+        "goalMet",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserLearningProfile" },
+      "description": "Learner profile, daily goal, streak summary, and unlocked medals."
+    },
+    "/users/{userId}/wordProgress/{wordId}": {
+      "schema": { "$ref": "#/entities/WordProgressRecord" },
+      "description": "Per-word mastery and mistake notebook records."
+    },
+    "/users/{userId}/checkIns/{dateKey}": {
+      "schema": { "$ref": "#/entities/DailyCheckInRecord" },
+      "description": "Daily check-in records for streak calendar."
+    }
+  }
+}
