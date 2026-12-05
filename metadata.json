@@ -1,0 +1,6 @@
+{
+  "name": "王子学英语",
+  "description": "专为小学和初中孩子设计的850个经典基础英语单词学习应用，支持英语发音、每日打卡与错题本复习。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
